@@ -1,0 +1,10 @@
+[package]
+name = "keystub-authority-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Keystub Authority: guard account layout, the messages a Falcon-512 key signs, and every authorization rule"
+
+[dependencies]
+solana-falcon512 = { workspace = true }
+sha2 = { workspace = true }

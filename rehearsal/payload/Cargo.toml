@@ -1,0 +1,21 @@
+[package]
+name = "qday-payload"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Fork-only attacker payload for the Q-Day Rehearsal: the code an attacker would upload after forging an upgrade-authority signature"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+pinocchio = { version = "0.11.0", default-features = false }
+
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }

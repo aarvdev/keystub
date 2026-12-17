@@ -1,0 +1,200 @@
+{
+ "program": "winter5vMwvf51xrSVPTxbAAD6qiSTmPeRTSizMCQCa",
+ "name": "Winterwallet (Blueshift)",
+ "slot": 482528474,
+ "authority": "21VbD6sGvLyuvkwLZMTXnuYJmPiAWUBDkdeH68q2sPyT",
+ "vaults": 22,
+ "vaultLamports": 21086215,
+ "elfBytes": 23536,
+ "elfSha256": "9c27f60e342f3f9c25b73c82e2c5dd5f7578e2c71dea19cf3c0fa8e7c8625068",
+ "payloadBytes": 4952,
+ "delaySlots": 9000,
+ "guard": "AogpQXgujmZKc6jJey4g8Q6YhcLL1fHnFhiS8Mdaex9p",
+ "stolenUnguarded": 21086215,
+ "stolenGuarded": 0,
+ "steps": [
+  {
+   "act": "1",
+   "actor": "attacker",
+   "title": "Attacker tries to sign as the upgrade authority",
+   "ok": false,
+   "expect": "blocked",
+   "error": "transaction error 11",
+   "cu": 0,
+   "note": "Without the private key the signature is rejected by the network."
+  },
+  {
+   "act": "2",
+   "actor": "attacker",
+   "title": "Attacker calls the vaults directly",
+   "ok": false,
+   "expect": "blocked",
+   "error": "invalid instruction data",
+   "cu": 180,
+   "note": "The vaults' own Winternitz checks still hold: this part really is quantum-safe."
+  },
+  {
+   "act": "2",
+   "actor": "attacker",
+   "title": "Attacker uploads a 4952-byte payload, signing as the upgrade authority",
+   "ok": true,
+   "expect": "pass",
+   "cu": 2370
+  },
+  {
+   "act": "2",
+   "actor": "attacker",
+   "title": "Attacker replaces Winterwallet's code",
+   "ok": true,
+   "expect": "pass",
+   "cu": 2370
+  },
+  {
+   "act": "2",
+   "actor": "attacker",
+   "title": "The attacker's code now answers at Winterwallet's address",
+   "ok": true,
+   "expect": "pass",
+   "error": "QDAY marker: attacker code is running",
+   "cu": 25
+  },
+  {
+   "act": "2",
+   "actor": "attacker",
+   "title": "Attacker empties all 22 vaults",
+   "ok": true,
+   "expect": "pass",
+   "cu": 117,
+   "note": "0.021086 SOL moved to the attacker. No Winternitz signature was needed."
+  },
+  {
+   "act": "3",
+   "actor": "owner",
+   "title": "Before Q-Day: owner creates the guard with a Falcon-512 key from their seed phrase",
+   "ok": true,
+   "expect": "pass",
+   "cu": 190349,
+   "note": "transaction 1210 bytes, 190,349 CU"
+  },
+  {
+   "act": "3",
+   "actor": "owner",
+   "title": "Owner proves the Falcon key and hands the upgrade authority to the guard",
+   "ok": true,
+   "expect": "pass",
+   "cu": 330533,
+   "note": "Falcon-512 verified onchain, 330,533 CU. Upgrade authority is now AogpQXgujmZKc6jJey4g8Q6YhcLL1fHnFhiS8Mdaex9p, an address with no private key."
+  },
+  {
+   "act": "3",
+   "actor": "attacker",
+   "title": "Q-Day. Attacker forges the old key and tries the same upgrade",
+   "ok": false,
+   "expect": "blocked",
+   "error": "Incorrect authority provided",
+   "cu": 2370,
+   "note": "The old Ed25519 key no longer has any authority."
+  },
+  {
+   "act": "3",
+   "actor": "attacker",
+   "title": "Attacker tries to take the authority back with a forged signature",
+   "ok": false,
+   "expect": "blocked",
+   "error": "Incorrect authority provided",
+   "cu": 2370
+  },
+  {
+   "act": "3",
+   "actor": "attacker",
+   "title": "Attacker tries to sign the upgrade as the guard itself",
+   "ok": false,
+   "expect": "blocked",
+   "error": "AogpQXgu… is off the Ed25519 curve: no private key exists to recover or forge",
+   "cu": 0,
+   "note": "Only the Keystub Authority program can sign for its guard, and only after a Falcon approval."
+  },
+  {
+   "act": "3",
+   "actor": "attacker",
+   "title": "Attacker approves their malicious buffer with their own Falcon key",
+   "ok": false,
+   "expect": "blocked",
+   "error": "Keystub Authority: BadSignature",
+   "cu": 326946,
+   "note": "Forging Ed25519 does not help against Falcon-512."
+  },
+  {
+   "act": "3",
+   "actor": "attacker",
+   "title": "Attacker tries to run an upgrade nobody approved",
+   "ok": false,
+   "expect": "blocked",
+   "error": "Keystub Authority: NoPendingUpgrade",
+   "cu": 629
+  },
+  {
+   "act": "3",
+   "actor": "attacker",
+   "title": "Attacker tries to empty the vaults",
+   "ok": false,
+   "expect": "blocked",
+   "error": "invalid instruction data",
+   "cu": 180,
+   "note": "Winterwallet's real code is still running. Vaults hold 0.021086 SOL."
+  },
+  {
+   "act": "3",
+   "actor": "attacker",
+   "title": "Attacker secretly flips a byte in the owner's release buffer (forged signature)",
+   "ok": false,
+   "expect": "blocked",
+   "error": "Keystub Authority: BadSignature",
+   "cu": 346126,
+   "note": "The owner's Falcon approval covers the exact bytes they built; tampered bytes never match."
+  },
+  {
+   "act": "3",
+   "actor": "owner",
+   "title": "Owner approves their real release with Falcon-512",
+   "ok": true,
+   "expect": "pass",
+   "cu": 345894,
+   "note": "Hash of 23,536 bytes checked onchain, 345,894 CU. Public delay of 9,000 slots starts."
+  },
+  {
+   "act": "3",
+   "actor": "anyone",
+   "title": "Anyone tries to run it early",
+   "ok": false,
+   "expect": "blocked",
+   "error": "Keystub Authority: TooEarly",
+   "cu": 632
+  },
+  {
+   "act": "3",
+   "actor": "anyone",
+   "title": "After the delay, anyone runs the approved upgrade",
+   "ok": true,
+   "expect": "pass",
+   "cu": 4646
+  },
+  {
+   "act": "3",
+   "actor": "owner",
+   "title": "Winterwallet now runs exactly the release the owner approved",
+   "ok": true,
+   "expect": "pass",
+   "note": "sha256 9c27f60e342f3f9c…, same as mainnet."
+  },
+  {
+   "act": "3",
+   "actor": "attacker",
+   "title": "Attacker tries the vaults one last time",
+   "ok": false,
+   "expect": "blocked",
+   "error": "invalid instruction data",
+   "cu": 180
+  }
+ ]
+}

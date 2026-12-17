@@ -1,0 +1,126 @@
+Q-Day sweep: 122 programs (keypair or Squads v4 authority)
+
+  REPLACED  PumpSwap AMM                             3 forged Squads members
+  REPLACED  pfeeUxB6jkeY1Hxd7CsFCAjcbHA9rWtchMGdZ6Vo 3 forged Squads members
+  REPLACED  Phoenix: Eternal                         3 forged Squads members
+  REPLACED  Pump.fun                                 3 forged Squads members
+  REPLACED  Tri3NG4HkZ6DddYPKoX2ehgkqFtDuej9Aspw5Bmv 1 forged key
+  REPLACED  ojh19ojaKduoJZuaJADhcVGp4xt1TcdAvZmpVsCo 1 forged key
+  REPLACED  DiabLokxisGR8P4Qqp2QL6PmBhhVsdzPstCE4WoL 1 forged key
+  REPLACED  Raydium CLMM                             3 forged Squads members
+    failed  dijkbkCAKfFTCxQg3u1pg82gVU1jJGHBBRcteD11 3 forged Squads members  [vaultTransactionExecute: invalid program argument]
+  REPLACED  BiSoNHVpsVZW2F7rx2eQ59yQwKxzU5NvBcmKshCS 1 forged key
+  REPLACED  9KLLchQVJpGkw4jPuUmnvqESdR7mtNCYr3qS4iQL 2 forged Squads members
+  REPLACED  orafZ4BdfzikRRg498P23vG3EdEyMR7bYoYcD2zc 2 forged Squads members
+  REPLACED  9KGuApSJZmxHaFzk7pYM6W3feZvowVT1q6thnEGs 1 forged key
+  REPLACED  tickUcsEQegChaAuo9VYQQztB4ZGApY6ZT4FkULW 1 forged key
+    failed  W1LDCARDa67SPBG7TFpQivHnEZXRtxCFP13ysEd1 1 forged key  [invalid program argument]
+  REPLACED  MAyhSmzXzV1pTf7LsNkrNwkWKTo4ougAJ1PPg47M 3 forged Squads members
+  REPLACED  8Tww5R7ZqEH1YNULRsPfhodvpePaeWSj7LiQnSiQ 1 forged key
+  REPLACED  FLASHX8DrLbgeR8FcfNV1F5krxYcYMUdBkrP1EPB 1 forged key
+  REPLACED  HumidiFi                                 1 forged key
+  REPLACED  Polaris Obsidian AMM                     3 forged Squads members
+  REPLACED  2DNbzPochEcyCcWMbL4d9S3u9QqQEj5bbe6cSZFv 1 forged key
+  REPLACED  6Vo3245eszAb5wuqEMw8mGdbfRUdKbHhDHP5LcaG 3 forged Squads members
+  REPLACED  FW6zUqn4iKRaeopwwhwsquTY6ABWLLgjxtrC3VPn 1 forged key
+  REPLACED  Orca Whirlpools                          6 forged Squads members, 24h lock waited out
+  REPLACED  9a7wJZRYKtpbe6ThyncvgmjEhiGSt3wdYCpTwjqG 1 forged key
+  REPLACED  Swap Program                             1 forged key
+  REPLACED  dammHkt7jmytvbS3nHTxQNEcP59aE57nxwV21Ydq 3 forged Squads members
+  REPLACED  FLiNTXPwppyoJabCoxc2uiiRygAHpmMXajiDXo2U 4 forged Squads members
+  REPLACED  3vHAVbqXVS4i9gqmfuxsWMb92HRncQo38uQCKDRJ 1 forged key
+  REPLACED  Archer Exchange                          3 forged Squads members, 1h lock waited out
+  REPLACED  HiP3dRdEbzPETVLrwu7Mht6G3XQkPVF6dUgXtDFe 1 forged key
+  REPLACED  2PJsJs6uV8KsEvP1Yw2zbFRe1YY78qeLxwtb7sC9 1 forged key
+  REPLACED  hydHwdP54fiTbJ5QXuKDLZFLY5m8pqx15RSmWcL1 1 forged key
+  REPLACED  B72M6nyCLFgWiJtAN4naUTminMiTmyGcEqQHXwVe 1 forged key
+  REPLACED  Gze1bbQ44mDQj8CzsLappXwJ5cRYpAqWtwpNp9D2 1 forged key
+  REPLACED  Gpo37B5d7U9esuRezX2KKnm15Z43GDGcpwBVmMFD 1 forged key
+  REPLACED  2ejTrhzUZeyyBPJ3YgH9sszBD51oEkQ9CbcAgRCd 1 forged key
+  REPLACED  idemJL67fKhpev5vKcxHrosuVyTat6wVC9sFfoPV 1 forged key
+  REPLACED  DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V2 2 forged Squads members
+  REPLACED  DZNTS5ujuiyx1mazqCPdYPzEyE2VrTPPb6QbqBUf 2 forged Squads members
+  REPLACED  6mYsy372k5esqy7d7BGXTFimYzDNAGbmd87fPF9p 1 forged key
+  REPLACED  2ygRa2JZreUe2iQsUzySxGSM7LoLSuFkS1EzsSGK 1 forged key
+  REPLACED  FD1amxhTsDpwzoVX41dxp2ygAESURV2zdUACzxM1 3 forged Squads members
+  REPLACED  6MWVTis8rmmk6Vt9zmAJJbmb3VuLpzoQ1aHH4N6w 1 forged key
+  REPLACED  HipFvDe8YeZ4WP8MFUoo5YefNv7JzKkiiBT1wnFZ 1 forged key
+  REPLACED  3TK9D8aoBFYjYZtKCjciPrVrRStsnvo7KmpcJqDa 1 forged key
+  REPLACED  Phoenix: Eternal                         1 forged Squads members
+  REPLACED  Ku9WHfyZYTHuPK3WTSTXBaCrLb18sR9dqowAHwpT 1 forged key
+  REPLACED  BPodLBws7bPeqyCPhXuA9hchrqnB7CdLViVmay5V 1 forged key
+  REPLACED  E2uCGJ4TtYyKPGaK57UMfbs9sgaumwDEZF1aAY6f 1 forged key
+  REPLACED  QuaNtZsgYRe5Z9Bk4LZ4cTD9tbkVoyCNf1R2BN9b 1 forged key
+  REPLACED  HVi6VyyLvTtFTA8f8atavxVjUKi8WjmnydfKgoZK 1 forged key
+  REPLACED  ECrRpKfjfCzE74wke1ogVtbvNftJsB42HwtsrZUL 1 forged key
+  REPLACED  6RCmQ8XMQCJnPbNDQa8U9ucAS9hk4tXQeps96V7p 1 forged key
+  REPLACED  MEViEnscUm6tsQRoGd9h6nLQaQspKj7DB2M5FwM3 1 forged key
+  REPLACED  Raydium CPMM                             3 forged Squads members
+  REPLACED  4Qv3mbzcq1bKmrhGG4voS3EemfPd7f838FLUU7wB 1 forged key
+  REPLACED  BoobsBSMpFRBA91sNwKLYShRRQPH5GjoCH4NhLUt 1 forged key
+  REPLACED  8ZkM1BNwh2ttak7zsC9DP2QHXqZaMxaZ6ryrpQe1 1 forged key
+  REPLACED  SoLS1k73b1QeSMCGZETKKFKGnv6AfNajrsb166CJ 1 forged key
+  REPLACED  5WoHFfKRctqySZBoXeR3e1kb2T5yQQedmRxoPmUg 1 forged key
+  REPLACED  BJpmo5NJgDG8MxFaGvmPEwpMeeCEfKb6DidxyZ22 1 forged key
+  REPLACED  DRVSpZ2YUYYKgZP8XtLhAGtT1zYSCKzeHfb4DgRn 2 forged Squads members
+  REPLACED  Kamino Lend                              5 forged Squads members, 24h lock waited out
+  REPLACED  ora9cnKGkXTpdXekBBEgWW3txYgHWQPb7jXgJXGk 1 forged key
+  REPLACED  Raydium AMM Program                      3 forged Squads members
+  REPLACED  pancake-clmm                             4 forged Squads members, 48h lock waited out
+  REPLACED  manifest                                 4 forged Squads members
+  REPLACED  8J2njBaReTfkohiLkinXGvJ2Hn55e9gp9mC4nCnd 1 forged key
+  REPLACED  SCoRcH8c2dpjvcJD6FiPbCSQyQgu3PcUAWj2Xxx3 1 forged key
+  REPLACED  term9YPb9mzAsABaqN71A4xdbxHmpBNZavpBiQKZ 2 forged Squads members
+  REPLACED  9NU8FTgXRPmf1KBfPsaRPx8hs9j416zyFZ62UDVV 1 forged key
+  REPLACED  B3Jsr57ZGFqvWRrkCxT5fczwGBJ7rrXeRJK9HMEU 1 forged key
+  REPLACED  proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkC 1 forged key
+  REPLACED  prediCtPZCttYMvm2W3PtxmMxLmT1dtN7riU6Cxh 2 forged Squads members
+  REPLACED  BYUt9JAatQezrHCHDr9MHuSgdH6oefQJ2htEkPLd 1 forged key
+  REPLACED  Phoenix: Manticore                       3 forged Squads members
+  REPLACED  DHV4Kqg4j2RfkUMWfhKeSBwC6Xyh8bXRaQRqhZb5 1 forged key
+  REPLACED  CcmRKTuZCGJBWQwMHvDYApBRvSZNHqGJXkznqpDT 2 forged Squads members
+  REPLACED  MktiyFj9mVdLQgj45AXvJdoaHvF9PkuU1UmA2uwP 1 forged key
+  REPLACED  261eMUSHi6432WL4KbRDiZacnw9HqJLXeWRvN4iJ 1 forged key
+  REPLACED  okxHJ2MSs2qyGHpoTTYGPTefbVkDFUkqYCL2Pdnq 1 forged key
+  REPLACED  EHbpdi8WraHgjcQebkPTjgRQEHUhiayDr3SXFyc2 3 forged Squads members
+  REPLACED  BUoG3r8m4PXtvUocAocW3vj89nXfJbfvQf4HDoEs 1 forged key
+  REPLACED  goonuddtQRrWqqn5nFyczVKaie28f3kDkHWkHtUR 3 forged Squads members
+  REPLACED  DoVEsk76QybCEHQGzkvYPWLQu9gzNoZZZt3TPiL5 4 forged Squads members, 24h lock waited out
+  REPLACED  byreal-clmm                              3 forged Squads members
+  REPLACED  BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrs 1 forged key
+  REPLACED  yoLovHV5eT4DNPMG2Bu1NLmq8nVygEAPrNT1Rx6v 3 forged Squads members
+  REPLACED  Raydium LaunchLab                        3 forged Squads members
+  REPLACED  8EEHNEBURwSoFvenv6hEYo4fyaVzNJM6dfnS4phJ 1 forged key
+  REPLACED  HFn8GnPADiny6XqUoWE8uRPPxb29ikn4yTuPa9MF 5 forged Squads members, 24h lock waited out
+  REPLACED  Prism8hsRo6Ww5jiN5Zeh3YDPLZHqHduCPSAV7JF 2 forged Squads members
+  REPLACED  ESNiV2Zp8jq2D4eXiZhB26hAUY9heg8t6dFcYDp4 1 forged key
+  REPLACED  Jupiter Lend Liquidity                   4 forged Squads members, 12h lock waited out
+  REPLACED  7TRGGNEt2sUhfmHvPZXy5nApSTVr31gh52ZLuJNS 1 forged key
+  REPLACED  jupgfSgfuAXv4B6R2Uxu85Z1qdzgju79s6MfZekN 4 forged Squads members, 12h lock waited out
+  REPLACED  4i9Z2N9zbMScC63eUGCmw5JrbZDv2dhJ3dstNtAc 1 forged key
+  REPLACED  Dsug6JqUcLJaTJCx7ufPREeHjnMakmVEAYSi5oaA 3 forged Squads members
+  REPLACED  T1TANpTeScyeqVzzgNViGDNrkQ6qHz9KrSBS4aNX 3 forged Squads members
+  REPLACED  7BAkoJjbd8g3fLChA8Nw7WDmhRiyccGz5pT2MzQB 1 forged key
+  REPLACED  GMgnVFR8Jb39LoXsEVzb3DvBy3ywCmdmJquHUy1L 1 forged key
+  REPLACED  ZERor4xhbUycZ6gb9ntrhqscUcZmAbQDjEAtCf4h 1 forged key
+  REPLACED  Dkff41pZqcrfBssbh9uWH9AKKkRfKgMGfH737JHC 1 forged key
+  REPLACED  6FDAtCkb7dsh9KHsrFDciSdZSPCHPoQq4BYpsBbg 1 forged key
+  REPLACED  6czwK2EXtbPZazHstX7AGcYP7Y82hUhyKEoDSY3m 1 forged key
+  REPLACED  24oHPnc33cr6FUEBS6uNhowT5LthURNQrG86eDz1 1 forged key
+  REPLACED  6nXeJg2MFqZsqCNoWdMTNxUvfaZk7m16qWhssbqe 1 forged key
+  REPLACED  Fermi v1                                 1 forged key
+  REPLACED  DQdsmQiC9cR123pievQqXoxiExczd97D8Nxpn9cE 1 forged key
+  REPLACED  vELoC1audYbSYVRXn1vPaV8Axoa9oU6BYmNGZZBD 5 forged Squads members, 1h lock waited out
+  REPLACED  HbPEwwAbEqbTJ3H8gJc7VYw1VB7ZMTRAm5u1QvQi 1 forged key
+  REPLACED  GKybPT5ZzV5NgkXy1Pa8Bnu14MS7euEtK8j9zWHz 1 forged key
+  REPLACED  BFYBPr47FWWcH13tQBAei8zCKkyb7mJdSrG4RdM5 1 forged key
+  REPLACED  D3JGiTfCCqGxqKEEPjR7burcm1DeXZka7J1UGxgn 1 forged key
+  REPLACED  C7czDHdCNhC3b5seLcDpc8zNoxacp5ipJUjMma7B 1 forged key
+  REPLACED  Loopscale BEAM                           4 forged Squads members, 24h lock waited out
+  REPLACED  4jTkDvg5bgmvvRbkJQYemSbea4bXzM5xgEFa2Zg8 1 forged key
+  REPLACED  NA777pkN8YYSsQKk1zvwKgJmThtuWbmhonzJxRAR 1 forged key
+  REPLACED  4HHhmKvQADRnEgQStMMWRJRxxxB4xbtW6QEJCP23 1 forged key
+  REPLACED  GMGNreQcJFufBiCTLDBgKhYEfEe9B454UjpDr5Ca 1 forged key
+  REPLACED  6SrX78yMzcB1EhntimLEi8YT1j7a2rUexaxZkxTa 1 forged key
+
+120 of 122 programs had their code replaced on the fork.

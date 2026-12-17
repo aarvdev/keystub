@@ -4,6 +4,14 @@ A quantum-safe vault for SOL and SPL tokens on Solana. Funds sit in a PDA that o
 moves when a **Winternitz one-time signature** (hash-based, post-quantum) checks out.
 Every send uses a fresh key, like tearing one ticket off a roll.
 
+## Q-Day Rehearsal and Keystub Authority (Quantum Solana)
+
+A quantum-safe vault is only as safe as the program behind it. [`rehearsal/`](rehearsal/) copies real mainnet
+state into a local fork, switches Q-Day on (any Ed25519 signature forgeable), and shows that 143 of Solana's
+150 busiest programs can have their code replaced, proving it for 120 of 122 by actually replacing their code
+on the fork. It then drains every live Winterwallet vault without a single Winternitz signature, and runs the
+same attack against [`authority/`](authority/), a Falcon-512 upgrade authority with a public delay, which holds.
+
 ## No SOL needed to launch
 
 Keystub deploys **no program of its own**. It uses Blueshift's open-source Winterwallet

@@ -1,0 +1,19 @@
+[package]
+name = "keystub-authority"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "Keystub Authority onchain program: a post-quantum (Falcon-512) upgrade authority with a public delay"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+keystub-authority-core = { workspace = true }
+pinocchio = { workspace = true, features = ["cpi", "account-resize"] }
+pinocchio-system = { workspace = true, features = ["account-resize"] }
+solana-address = { version = "2.6.0", features = ["copy", "curve25519"] }
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }

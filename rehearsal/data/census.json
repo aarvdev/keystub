@@ -1,0 +1,5547 @@
+{
+ "generatedAt": "2026-12-17T07:59:32.633Z",
+ "rpc": "public mainnet RPC",
+ "sample": {
+  "blocks": 80,
+  "txs": 29327,
+  "nonVote": 18615,
+  "firstSlot": 482316494,
+  "lastSlot": 482529794,
+  "firstTime": 1797448409,
+  "lastTime": 1797494259
+ },
+ "precompileTxs": {
+  "ed25519": 90,
+  "secp256k1": 0,
+  "secp256r1": 1
+ },
+ "totals": {
+  "ranked": 150,
+  "falls": 143,
+  "immutable": 6,
+  "native": 0,
+  "keypair": 79,
+  "squads": 57,
+  "pda": 7,
+  "oneForgery": 81,
+  "pqRoot": 0,
+  "busiestFallingShare": 0.24609186140209507,
+  "txTouchingFalling": 16368,
+  "txTouchingFallingShare": 0.8792908944399678,
+  "hiddenCryptoPrograms": 16,
+  "forkProven": 120,
+  "forkTried": 122
+ },
+ "programs": [
+  {
+   "id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+   "name": "Token Program",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "3gvYRKWyXRR9xKWe1ZjPhLY5ZJRN7KDB4rFZFGoJfFk2",
+   "deploySlot": 419472000,
+   "txShare": 0.27864625302175666,
+   "txs": 5187,
+   "ranked": true,
+   "authority": {
+    "kind": "immutable",
+    "why": "upgrade authority set to None"
+   },
+   "verdict": {
+    "falls": false,
+    "forgeries": null,
+    "line": "No upgrade key. The code cannot be swapped.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+   "name": "Token-2022 Program",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "DoU57AYuPFu2QU514RktNPG22QhApEjnKxnBcu4BHDTY",
+   "deploySlot": 460497271,
+   "txShare": 0.24609186140209507,
+   "txs": 4581,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "BnD53519LK7QM4ERBGvLedZDe1VoTPgtiBkGPWAACiMZ",
+    "vault": "AeLmXCbPaQHGWRLr2saFsEVfmMNuKnxRAbWCT9P5twgz",
+    "threshold": 4,
+    "members": [
+     "3URRPr96EV2wuNRgQKwQpuZitHHsVyDUen1eRSvEun9G",
+     "695qfHzPAWm6dPtGZo983KT77Jf61EefD96thPNPsbRL",
+     "7zunX7xbffz6Y39gn4Nbm589oAbuhd5tWyGhuupKH88d",
+     "9rcDBMdArYH8D9myxSf3tSjvsDnLS1NW4WiaYveJxErM",
+     "FRodS23aHiqYy9TY4CRFsb8ARa6MVh4ZKrQfAha61xv8",
+     "Gu3KNqe4QvBoiDjYQrTCZm7VRLBm16Qd9g9k6nxmuvDb"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-6 Squads v3 multisig: 4 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+   "name": "Associated Token Program",
+   "project": null,
+   "loader": "BPFLoader2111111111111111111111111111111111",
+   "programData": null,
+   "deploySlot": null,
+   "txShare": 0.20741337630942788,
+   "txs": 3861,
+   "ranked": true,
+   "authority": {
+    "kind": "immutable",
+    "why": "legacy loader, no upgrade path"
+   },
+   "verdict": {
+    "falls": false,
+    "forgeries": null,
+    "line": "No upgrade key. The code cannot be swapped.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+   "name": "PumpSwap AMM",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "6naEzKeUuFh1Jeeu51NXQgr5qkXgXtc9WKNct4xynVJc",
+   "deploySlot": 477469907,
+   "txShare": 0.1470856835885039,
+   "txs": 2738,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "2yMoQqQrtbhq3nQ3wFoQQawWS65qcqUXcwHEYha4rshW",
+    "vault": "7gZufwwAo17y5kg8FMyJy2phgpvv9RSdzWtdXiWHjFr8",
+    "threshold": 3,
+    "members": [
+     "3jmnhyiZvc3pma4sxThrGdUodyDFcd3AvvVMTQMfQcbe",
+     "4tbEe4AquJWyMh7f7yE5poFChhsuPbeGh7EHVQCvq2N8",
+     "GhsuheYZYG3KEBnGifZmwtkv8wVvQ1unSU2rKkpwZ9Ak",
+     "HD9Lpu4XhzZXSZKTL9ozddccSxMXuX8nwyZKLjDXKuc8"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "pfeeUxB6jkeY1Hxd7CsFCAjcbHA9rWtchMGdZ6VojVZ",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "75Uu23mqWBb8LM8vDppqC1mQAnCcBuLXhVaDezVMQLRw",
+   "deploySlot": 471854409,
+   "txShare": 0.13832930432446952,
+   "txs": 2575,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "2yMoQqQrtbhq3nQ3wFoQQawWS65qcqUXcwHEYha4rshW",
+    "vault": "7gZufwwAo17y5kg8FMyJy2phgpvv9RSdzWtdXiWHjFr8",
+    "threshold": 3,
+    "members": [
+     "3jmnhyiZvc3pma4sxThrGdUodyDFcd3AvvVMTQMfQcbe",
+     "4tbEe4AquJWyMh7f7yE5poFChhsuPbeGh7EHVQCvq2N8",
+     "GhsuheYZYG3KEBnGifZmwtkv8wVvQ1unSU2rKkpwZ9Ak",
+     "HD9Lpu4XhzZXSZKTL9ozddccSxMXuX8nwyZKLjDXKuc8"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "EtrnLzgbS7nMMy5fbD42kXiUzGg8XQzJ972Xtk1cjWih",
+   "name": "Phoenix: Eternal",
+   "project": "https://phoenix.trade/",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "B5ayDaz9HegiNZqYeBtcFqfZBVSGwjB2CJgHshoSfMQg",
+   "deploySlot": 481431678,
+   "txShare": 0.07472468439430567,
+   "txs": 1391,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "Eq2cke33VYoMpunvbMdeCi44PLX7RLzttgFibvvUjvpc",
+    "vault": "GPgADQrhzGoUgLqxsZMKvSpwcLaJFVTq6gEixKhmcwpm",
+    "threshold": 3,
+    "members": [
+     "57BffiGLUo9rUwAKVEGNruetzXMms41ycriH7Pn2cbpt",
+     "5RPc1wFyVv6yzcZ6SMLZvsvfX15aKiguuqJh7BJvRPD8",
+     "5mvmuUfHCEYRJqb9ogwKrDT7XJMqvbjmeAwyMHxAeEWU",
+     "6BFp9EY4CUUfH3v9MPgAxuqnFvFEN96EUUQRYnrG8Zg5",
+     "8FJbQMvy41YfuKcYFWADYfAqSHJd7UwuWKpVmM4FuHU3",
+     "DLAjkp9yNEmuSzCX3EmnX1X7AWcwZFtrbLcWba2Ehe1Q",
+     "EJ326n22QeFgB7NWhRnk9wsf6V3MZ2anq9EVvkCtDTzZ",
+     "EfmQ37LAZ8KdRaaGHeNbDQnreoaEzCcCFRUpUZf7uoFC",
+     "Et1hxiyNF4D82PWN5RZQPVpTq1j2hYHoQgzPschUgED3"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-9 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+   "name": "Pump.fun",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "B5MvUwXdiW1NMM6QFFD3ssPKBujD4zMohncbM73Z2BQu",
+   "deploySlot": 477469970,
+   "txShare": 0.057480526457158204,
+   "txs": 1070,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "2yMoQqQrtbhq3nQ3wFoQQawWS65qcqUXcwHEYha4rshW",
+    "vault": "7gZufwwAo17y5kg8FMyJy2phgpvv9RSdzWtdXiWHjFr8",
+    "threshold": 3,
+    "members": [
+     "3jmnhyiZvc3pma4sxThrGdUodyDFcd3AvvVMTQMfQcbe",
+     "4tbEe4AquJWyMh7f7yE5poFChhsuPbeGh7EHVQCvq2N8",
+     "GhsuheYZYG3KEBnGifZmwtkv8wVvQ1unSU2rKkpwZ9Ak",
+     "HD9Lpu4XhzZXSZKTL9ozddccSxMXuX8nwyZKLjDXKuc8"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "Tri3NG4HkZ6DddYPKoX2ehgkqFtDuej9Aspw5BmvSo4",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "45i3gh5ey3JmXMZEnNCX4KKcivjNkTauVFrHcS3zSiCb",
+   "deploySlot": 473908515,
+   "txShare": 0.029438624764974483,
+   "txs": 548,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "thxNtkTCcsZY45eA4R67wkJBEgLi5ERCPm93fZRxY4B"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG",
+   "name": "Meteora DAMM v2",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "AUh8bm2XsMfex3KjYGcM3G4uBqUNSDw6HEhWaWMYnyPH",
+   "deploySlot": 457080014,
+   "txShare": 0.028149341928552243,
+   "txs": 524,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "CoEsykatDegLB7pcMJia79JSriDdi71nPnjgeSfw623k",
+    "vault": "JADaUV8kvDpDbJr55wxXJHVaBS3VCj8thZZHjfeuCVLd",
+    "threshold": 4,
+    "members": [
+     "2zCDP8kxALyd7G86r4tDE8WrQBdLaUnfpSCwr7snSBcF",
+     "3TgZadr6GVAeFAJSpQcYDy4qnwr3ujNFMkJNkLK2VvT5",
+     "5unTfT2kssBuNvHPY6LbJfJpLqEcdMxGYLWHwShaeTLi",
+     "6g4uLg2cG2cajTqeaUVeXnruHDmP7x6k8ggGDczBUYRJ",
+     "CHRDWWqUs6LyeeoD7pJb3iRfnvYeMfwMUtf2N7zWk7uh",
+     "FUopZJvyZtumroCbv6WJ9sr8Uwmdbcm1PPyk8BwHzkBv",
+     "GaQiRh5oWQjcfBj7kYjp1PH5yYgnWnNPwZD9sgdg2JBd"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-7 Squads v3 multisig: 4 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "ojh19ojaKduoJZuaJADhcVGp4xt1TcdAvZmpVsCorch",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "2LG7p9rfwyLPYN1Sisv9oVzu2pmAX4kqbXFceG7PgUuE",
+   "deploySlot": 474206609,
+   "txShare": 0.027988181573999463,
+   "txs": 521,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "F6qazjHEsMwHowDpLEVbwyJrtczPBecgYtFFTeptz862"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "DiabLokxisGR8P4Qqp2QL6PmBhhVsdzPstCE4WoLxc5z",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "8ZGeaHYyoKj8EpzgNr9c2MEUWZtNgt6iG4JYkoi9NN7a",
+   "deploySlot": 482138887,
+   "txShare": 0.027128659683051302,
+   "txs": 505,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "Dm6bT5L4MeaEerrdPwwfGF3cACBCrsc3QvnEvKsDtgTh"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+   "name": "Raydium CLMM",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "HzD2cCXXT3UQNjMMY6kDv9w6gZ9qquSdfoGXrLL3LXx",
+   "deploySlot": 459932378,
+   "txShare": 0.026161697555734623,
+   "txs": 487,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "tr8rgazUrZzgdkfc6Q622nVJHMMzh29trdBE2uBHb4u",
+    "vault": "FytDrVzDybM1TwFQPGb8qaxZR7dBCzNeqT3vtQsceZQK",
+    "threshold": 3,
+    "members": [
+     "4aky1VxQ92ToCKvFtQhj7XbjKH4okmcHHNHDx4RriVgz",
+     "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+     "AZEvpc6RqVWt5uS1LiAXw9ann6bKKDwFBTCgZVWR2Zna",
+     "AaUu9okTZ9wUBTSYJ3QhXp7ssxGbabsAbyTJ91orVUUq"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "dijkbkCAKfFTCxQg3u1pg82gVU1jJGHBBRcteD11mBu",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "7btzN5NEjnZqdQECwT88XhixeGnZjz5YKqjYGYKxKE5z",
+   "deploySlot": 466119099,
+   "txShare": 0.02428149341928552,
+   "txs": 452,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "2D6zmpZbSFBWfV4auCcP4WvpxoJPXLhT5KZpN81srJ84",
+    "vault": "BBvfpKqYovhzEjS4Ch1xZXFdxkaoUiXsujR9kgN1t8iR",
+    "threshold": 3,
+    "members": [
+     "35g6N2Q1RRHaSbfsydurWr4qbBkJhY6zrqEM2zsbyyKL",
+     "44GfB9qgUJxPydDtp1oqPRvGcLrrAkepwZa5ifMhenX3",
+     "76xvAxEczhbrF7MDgF2GTGw18tCsSVWiwR1jz4CXBMn3",
+     "HQAdM6yj3EySx94n8emdDNzpnzpnPKZ7BW7aPwRL38Hp"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": false,
+    "forged": 3,
+    "steps": 5,
+    "slot": 482529794,
+    "timeLockSec": 0,
+    "error": "vaultTransactionExecute: invalid program argument"
+   }
+  },
+  {
+   "id": "BiSoNHVpsVZW2F7rx2eQ59yQwKxzU5NvBcmKshCSUypi",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "42snJ7ip4zKKsip3EtaMoBo8wzoRsQJSzgUSFXAVJFfG",
+   "deploySlot": 477463391,
+   "txShare": 0.023368251410153102,
+   "txs": 435,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "6dDjBZdpafRKe7WuVHYTF1HphW1BWiKqioMD5eBGYipS"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "9KLLchQVJpGkw4jPuUmnvqESdR7mtNCYr3qS4iQLabs",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "CxforiNdBMP9cRhsFng4HNxkMfRhp3XRGkMVk98YDvZL",
+   "deploySlot": 460876852,
+   "txShare": 0.020306204673650283,
+   "txs": 378,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "9GXduGJjKXqKRdW2SQavZQ2Lem9dD3mWb8a1dUKQ1uDH",
+    "vault": "CYuSbDiqMPfp3KeWqGJqxh1mUJyCefMQ3umDHhkuZ5o8",
+    "threshold": 2,
+    "members": [
+     "8YhbPqCriakqKF9QPqexRFZUkcrGZwZPKVtXhfp3JPw6",
+     "A4gTwQxs5Li5R4i4C6hgBskc8EsVBXLWJ2VXt86sJZAt",
+     "AKoWhpFs6p8NAXLZSwaA4dEffMjJXK3bPdoJmo8JcB14",
+     "DFkavqzYtF8Ap1PNiFUDx9EVV7ZixXy5VQxGWBHSp3b9",
+     "FE7PoxSZh8gTiS4powGbrA22La2EaYBFASntqkHNwJM9",
+     "FidApgTYLEVyQjMjBYQeB8HJ7FTdC5myYHQLz4CziSGb",
+     "HHeTz8FGnoPAkhzpcjvtwc9jeXi5F9gG5ui6XWXdCoFe",
+     "Hpjkd8GBoQ74vXbzDaEqoCFkc4Rx948LaeAd1A3w64Jw"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-8 Squads v4 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 2,
+    "steps": 7,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+   "name": "Jupiter Aggregator v6",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "4Ec7ZxZS6Sbdg5UGSLHbAnM7GQHp2eFd4KYWRexAipQT",
+   "deploySlot": 482328545,
+   "txShare": 0.02025248455546602,
+   "txs": 377,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "7ZyDFzet6sKgZLN4D89JLfo7chu2n7nYdkFt5RCFk8Sf",
+    "vault": "CvQZZ23qYDWF2RUpxYJ8y9K4skmuvYEEjH7fK58jtipQ",
+    "threshold": 4,
+    "members": [
+     "3ZR4gMzciDHZudi5e1evdESKZuCQEE9QNHLkMoRsfDxQ",
+     "89FnbsKH8n6FXCghGUijxh3snqx3e6VXJ7q1fQAHWkQQ",
+     "8orpmxSAiVjHWBL3JDvdQtQUT4yYMDkPA72vW2cTVjiP",
+     "CHRDWWqUs6LyeeoD7pJb3iRfnvYeMfwMUtf2N7zWk7uh",
+     "Dg5NLa5JuwfRMkuwZEguD9RpVrcQD3536GxogUv7pLNV",
+     "EhJqf1p39c8NnH5iuZAJyw778LQua1AhZWxarT5SF8sT",
+     "GGG2JyBtwbPAsYwUQED8GBbj9UMi7NQa3uwN3DmyGNtz"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-7 Squads v3 multisig: 4 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "orafZ4BdfzikRRg498P23vG3EdEyMR7bYoYcD2zcwiD",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "95PVwF8CBfZhqYGjWHa2rBfFJ93fU61S3WQT956X9pEc",
+   "deploySlot": 457296652,
+   "txShare": 0.01890948160085952,
+   "txs": 352,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "EX8Yout2u5avwqiUXzPFBZuj5vUp7WvSZ2SKFfz5MPog",
+    "vault": "6YrRV52Eq3qmWYyMsq9Wn3kCTokk1xYQJgpKQTWrKj7b",
+    "threshold": 2,
+    "members": [
+     "6HZvJRfNP1TKihppNAAYL6WmqUTbbXtqq7Lb48bftMtL",
+     "ErwESyaczwC6CkQDE6uv3fJJQVJKP48LoXqYucqNFZoy"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-2 Squads v4 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 2,
+    "steps": 7,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+   "name": "Memo Program",
+   "project": null,
+   "loader": "BPFLoader2111111111111111111111111111111111",
+   "programData": null,
+   "deploySlot": null,
+   "txShare": 0.017888799355358583,
+   "txs": 333,
+   "ranked": true,
+   "authority": {
+    "kind": "immutable",
+    "why": "legacy loader, no upgrade path"
+   },
+   "verdict": {
+    "falls": false,
+    "forgeries": null,
+    "line": "No upgrade key. The code cannot be swapped.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "9KGuApSJZmxHaFzk7pYM6W3feZvowVT1q6thnEGsTfzv",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "8SYWwhmZZTyYBgTtN293XA5CYjZdK7i7TmFKQbJEPmKD",
+   "deploySlot": 479926082,
+   "txShare": 0.01762019876443728,
+   "txs": 328,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "7pz4gH5PU1WZWsUxU8ULH6sTum9HhAkWDqg3GvAUot6Y"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "tickUcsEQegChaAuo9VYQQztB4ZGApY6ZT4FkULWY6N",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "6odXMcFnMa6j2FAzGh6kSsh6rtYvFvuZ4tYvkjU9U1dS",
+   "deploySlot": 437433498,
+   "txShare": 0.016223475691646522,
+   "txs": 302,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "DzxY3eGHb8qVfxSAmeqkTQEFiQ5XVmEfejNqZtdWyL2x"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "W1LDCARDa67SPBG7TFpQivHnEZXRtxCFP13ysEd1bWR",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "ZPohBgEg9SHDM41zeaehnY64efUzDFfpNG7KV57EDis",
+   "deploySlot": 478776837,
+   "txShare": 0.01541767391888262,
+   "txs": 287,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "UPgd1zNpfgYRRcudZyubhKPrrYKL7vKRmw25SR6qto5"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": false,
+    "forged": 1,
+    "steps": 2,
+    "error": "invalid program argument",
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "MAyhSmzXzV1pTf7LsNkrNwkWKTo4ougAJ1PPg47MD4e",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "4TXghKDfUy26yBMjicyfSfAp995GbLtNvW1d1uPSknub",
+   "deploySlot": 452655053,
+   "txShare": 0.014773032500671501,
+   "txs": 275,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "2yMoQqQrtbhq3nQ3wFoQQawWS65qcqUXcwHEYha4rshW",
+    "vault": "7gZufwwAo17y5kg8FMyJy2phgpvv9RSdzWtdXiWHjFr8",
+    "threshold": 3,
+    "members": [
+     "3jmnhyiZvc3pma4sxThrGdUodyDFcd3AvvVMTQMfQcbe",
+     "4tbEe4AquJWyMh7f7yE5poFChhsuPbeGh7EHVQCvq2N8",
+     "GhsuheYZYG3KEBnGifZmwtkv8wVvQ1unSU2rKkpwZ9Ak",
+     "HD9Lpu4XhzZXSZKTL9ozddccSxMXuX8nwyZKLjDXKuc8"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "8Tww5R7ZqEH1YNULRsPfhodvpePaeWSj7LiQnSiQ413y",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "9ZK4kapXSe2C2M9wqNa63EFMboEE4dmTRyrqqzawm2XP",
+   "deploySlot": 479608724,
+   "txShare": 0.014074670964276122,
+   "txs": 262,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "G9PvVCC9SDb2rKmN7scaH9B5UDFKggJeAL9NZRRzsk4F"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "FLASHX8DrLbgeR8FcfNV1F5krxYcYMUdBkrP1EPBtxB9",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "GsDbRnSMyWpwKn9AMXLLNYbjeDhoVmqC6vK9Srh2FDmB",
+   "deploySlot": 477541462,
+   "txShare": 0.012516787536932581,
+   "txs": 233,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "AxDepcBgxQXcEYTQokwbyR6D8R4fxF6aAQMs8Kr2TmjW"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "9H6tua7jkLhdm3w8BvgpTn5LZNU7g4ZynDmCiNN3q6Rp",
+   "name": "HumidiFi",
+   "project": "https://temporal.xyz",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "G9S64i58RRWJA28vZiNhnP56Ux4Ef7hfMgHNREnZZSom",
+   "deploySlot": 470572333,
+   "txShare": 0.012409347300564061,
+   "txs": 231,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "BYfBnGhT3oBnDAfMojHTQMzYBjrEL9W6hcrdrWMmuY2z"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "HBVw6bZtcCaezhcBrmfyXBSBRWCdv72271xQ4GPvms2z",
+   "name": "Polaris Obsidian AMM",
+   "project": "https://polarislab.xyz",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "6mcBm5FaVN41Mah1owk5zARZHWW9p3GhbRms9vPGCvVC",
+   "deploySlot": 482318540,
+   "txShare": 0.011388665055063122,
+   "txs": 212,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "Fqfz3YuU454n2DCi8ew23yvJiFwfhjmmZpJpfzDSdVEd",
+    "vault": "6iqLgPtKrpmJaXrAU8HmmcEWk9FVqsTZ2GF3eKD39xew",
+    "threshold": 3,
+    "members": [
+     "5feETWjS91fR6QX5Tg2ZaJRBGoqHSRnWn9f1RPVh7s3M",
+     "7Yn6CB8SU84kK2JYACMJ9gYnb53Xng7gXBMx7eJNbUwy",
+     "BauNa3WdPcqFisvXbRPc82kJEaDK8W26CwzjD35eXfrt",
+     "CHdfSw5znQQZGUwXeCEiDu544LQok4Wuj41k1iWjqJyF"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "2DNbzPochEcyCcWMbL4d9S3u9QqQEj5bbe6cSZFvKsbh",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "DKaQ149sS3HujBmdiwgET8q5iD1wgm6qeYchWxwatzf8",
+   "deploySlot": 478720859,
+   "txShare": 0.011120064464141821,
+   "txs": 207,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "6dDjBZdpafRKe7WuVHYTF1HphW1BWiKqioMD5eBGYipS"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+   "name": "Meteora DLMM",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "HZcJwcJ2njPDxZtpPoKnF8v2w9QAx2rS7TdJPSRkbEhu",
+   "deploySlot": 423977638,
+   "txShare": 0.011120064464141821,
+   "txs": 207,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "CoEsykatDegLB7pcMJia79JSriDdi71nPnjgeSfw623k",
+    "vault": "JADaUV8kvDpDbJr55wxXJHVaBS3VCj8thZZHjfeuCVLd",
+    "threshold": 4,
+    "members": [
+     "2zCDP8kxALyd7G86r4tDE8WrQBdLaUnfpSCwr7snSBcF",
+     "3TgZadr6GVAeFAJSpQcYDy4qnwr3ujNFMkJNkLK2VvT5",
+     "5unTfT2kssBuNvHPY6LbJfJpLqEcdMxGYLWHwShaeTLi",
+     "6g4uLg2cG2cajTqeaUVeXnruHDmP7x6k8ggGDczBUYRJ",
+     "CHRDWWqUs6LyeeoD7pJb3iRfnvYeMfwMUtf2N7zWk7uh",
+     "FUopZJvyZtumroCbv6WJ9sr8Uwmdbcm1PPyk8BwHzkBv",
+     "GaQiRh5oWQjcfBj7kYjp1PH5yYgnWnNPwZD9sgdg2JBd"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-7 Squads v3 multisig: 4 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "6Vo3245eszAb5wuqEMw8mGdbfRUdKbHhDHP5LcaGuTAB",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "5RWm5iSZx3XgcEQgEjdj7QYRsSRUhfHcAZE6fVKrNxhx",
+   "deploySlot": 454846926,
+   "txShare": 0.0110126242277733,
+   "txs": 205,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "2yMoQqQrtbhq3nQ3wFoQQawWS65qcqUXcwHEYha4rshW",
+    "vault": "7gZufwwAo17y5kg8FMyJy2phgpvv9RSdzWtdXiWHjFr8",
+    "threshold": 3,
+    "members": [
+     "3jmnhyiZvc3pma4sxThrGdUodyDFcd3AvvVMTQMfQcbe",
+     "4tbEe4AquJWyMh7f7yE5poFChhsuPbeGh7EHVQCvq2N8",
+     "GhsuheYZYG3KEBnGifZmwtkv8wVvQ1unSU2rKkpwZ9Ak",
+     "HD9Lpu4XhzZXSZKTL9ozddccSxMXuX8nwyZKLjDXKuc8"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "FW6zUqn4iKRaeopwwhwsquTY6ABWLLgjxtrC3VPnaWBf",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "xQU4hyE3Lv6cu3CZxjLHrfaKUM11y3RXrBpgArpCiGS",
+   "deploySlot": 480257117,
+   "txShare": 0.010314262691377921,
+   "txs": 192,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "DYAK4jpwhbScSpU9wCmDnUdWrK3zeNzefGYLqHQPzwEe"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+   "name": "Orca Whirlpools",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "CtXfPzz36dH5Ws4UYKZvrQ1Xqzn42ecDW6y8NKuiN8nD",
+   "deploySlot": 457152296,
+   "txShare": 0.00977706150953532,
+   "txs": 182,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF",
+    "vault": "GwH3Hiv5mACLX3ufTw1pFsrhSPon5tdw252DBs4Rx4PV",
+    "threshold": 5,
+    "members": [
+     "2UsxUedKwJuJSTywPcBXKPvg2MeA1eBcBxqbUsi7PShG",
+     "3bt2DTgKfo74Fx1WJd9b8vxRaKE9c3KgFhaAPkt1mXvi",
+     "4NJCNincafwMMwXhzK2CgokUJpLxaanZYEPK4avm89jj",
+     "4ZnVFX2c2XYSfBbYq3eegrULkcMtqChkAgshkToQKGqg",
+     "6DWfmaUTtgeUQe5cRQoUgHycQefnCDWVY2xkT9iCkddB",
+     "6JZgVwXjsEDrhGC3Qva12nkZtuFtE27meni36CXLou1X",
+     "6M7BQ6cChvcS6mpm9zyKKSquawdj1Hf7izXhrutK99HV",
+     "8xqdLe2KW5YiYbAGNEdeH2KqP4WvXVfFgt1QbKNSEVvt",
+     "BgV5ocPwmVjVgD999RBVDLUAQQxwPm3fRedhQxxBAjyp",
+     "CjEMD2yCavkXrcgxHDe7vSnyYmRxqmAEZZ9L7HvVLZKY",
+     "E2T3ah3ZDC32uifwdkD76TFV8AUGvXWo5EVTdmWKiUet",
+     "HNeMErwpEJFTMSNoK9fjhsedwvHQ7LMKxccDW9r2gumk"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 86400
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 5,
+    "line": "5-of-12 Squads v4 multisig: 5 forged Ed25519 signatures replace the code after a 24h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 6,
+    "steps": 10,
+    "slot": 482529794,
+    "timeLockSec": 86400
+   }
+  },
+  {
+   "id": "L2TExMFKdjpN9kozasaurPirfHy9P8sbXoAN1qA3S95",
+   "name": "Lighthouse Program",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "CJ5WEjifs4d77pEA9DpewppByFjHcAkNv3YYSuSoDk7c",
+   "deploySlot": 294179293,
+   "txShare": 0.009186140209508462,
+   "txs": 171,
+   "ranked": true,
+   "authority": {
+    "kind": "immutable",
+    "why": "upgrade authority set to None"
+   },
+   "verdict": {
+    "falls": false,
+    "forgeries": null,
+    "line": "No upgrade key. The code cannot be swapped.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "9a7wJZRYKtpbe6ThyncvgmjEhiGSt3wdYCpTwjqGxUD",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "GygN8X5peSnLojWbQAqCPMQw5nZ1q8mmEkwFt91igeT",
+   "deploySlot": 480903244,
+   "txShare": 0.0091324200913242,
+   "txs": 170,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "8jCejCqGBWe5ovgcvzqpu3BN2Dw18uTqo1mhciwEVWxa"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "SwaPpA9LAaLfeLi3a68M4DjnLqgtticKg6CnyNwgAC8",
+   "name": "Swap Program",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "FV9WWFWYzWHDpAc8oxiFKV1LmFUyWw7HGdo4GK19MiZW",
+   "deploySlot": 73737036,
+   "txShare": 0.009078699973139941,
+   "txs": 169,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "DpWjxjJE2SCsraeZqKqLtvdPjiaABmcmNAZSP9iUaGrn"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "dammHkt7jmytvbS3nHTxQNEcP59aE57nxwV21YdqEDN",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "BAwuiM5RM6GomgGsNRFH2q5HGgMiSpQVYccgc5kArbQM",
+   "deploySlot": 134493573,
+   "txShare": 0.008702659145850122,
+   "txs": 162,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "Er82vnftZhA2YrRZyuGpw1an3Ho585eYCAxNv2U9F2uY",
+    "vault": "FdtiepBtP98oU2uPNgAzUoGwggUDdRXwJH2KJo3oUaix",
+    "threshold": 3,
+    "members": [
+     "MK6bTjdEsvrBGjbm4s2UmeBKL6yRp1UeiUoXKyAzgf2",
+     "39JyWrdbVdRqjzw9yyEjxNtTbTKcTPLdtdCgbz7C7Aq8",
+     "45cZ5Fj97Va5Abipr6NN8Zf1BqZqWneSek1hU5cQRvhw",
+     "6WU7WGYywMENMQRabQVbmTKMFNuXGYQ3WNVmLnVHnEVy",
+     "BW9BDDXug3btfGHydLi6R78VJJB2xNrd3Qvve1vj3sjx"
+    ],
+    "configAuthority": "A1eC8n2tQBHPodn8sZHsc5XWciunZy9B1VgmcHgK1xhP",
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "3-of-5 Squads v4 multisig: 3 forged Ed25519 signatures, or 1 from its config authority replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "FLiNTXPwppyoJabCoxc2uiiRygAHpmMXajiDXo2Ub1z",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "FAbbsfrzMr3F23o3JCXBxDQMTyvRToHo8dx9UPh65ozr",
+   "deploySlot": 477557509,
+   "txShare": 0.008434058554928821,
+   "txs": 157,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "84tZVV6zX8M1kWnpSPCRzYr5bV9YidLHErr4KWncfFVY",
+    "vault": "91HspgfVRMNycZ9vNWnP8W24LZbsg8SNetqK1MEAHh6H",
+    "threshold": 3,
+    "members": [
+     "supi798RaGFdn7xN5UGAQcM8AJEZC96CWcwjhSCDLif",
+     "xzRp2tYaQKkNosFda1DuLQUwXuQ3siRc3Yjxr4yESPN",
+     "2aQBXexmkAHkR68dtT78fcSt6ju9W4EChDDogeL4nb47",
+     "APKPjK7Hgy1p2ixXzUh5qMLLkvPqzZrburrefb3UYQxK",
+     "BLHeFBgzah6me8fPxrK8orhjWSJgZaqAUVq55humfxSX",
+     "CoqNY526aA4rZUu3gGjEiBLVYbjV17FQP1qLvNHYr1dx",
+     "GeoeHA7y7Tatk3HK7osn3B6Y3zA48pypmFhEBMTUVuyQ",
+     "J6oDyq5D9nUeCsXXwWhyeMPJaBYj5eGQdG5i8YPKUCUC"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-8 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 4,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "3vHAVbqXVS4i9gqmfuxsWMb92HRncQo38uQCKDRJyBHg",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "DV72dfBXaV54SnQ2fFJgEJjsaXB2BShQGrVRKpjA3kdw",
+   "deploySlot": 472519932,
+   "txShare": 0.00821917808219178,
+   "txs": 153,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "9ehFPqjtZh6gE67o3dufRfEg2LWVFPNyCcAEABhfQvEq"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "dPro1D5wiqnGMH8vMDG23jh35btTHoWdyqXjqkqxe8n",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "2DWGYwAUkcKYKNiHcoH17ZA3VcYDrwUHd6LYeDXdTcNz",
+   "deploySlot": 480098866,
+   "txShare": 0.00789685737308622,
+   "txs": 147,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "CoEsykatDegLB7pcMJia79JSriDdi71nPnjgeSfw623k",
+    "vault": "JADaUV8kvDpDbJr55wxXJHVaBS3VCj8thZZHjfeuCVLd",
+    "threshold": 4,
+    "members": [
+     "2zCDP8kxALyd7G86r4tDE8WrQBdLaUnfpSCwr7snSBcF",
+     "3TgZadr6GVAeFAJSpQcYDy4qnwr3ujNFMkJNkLK2VvT5",
+     "5unTfT2kssBuNvHPY6LbJfJpLqEcdMxGYLWHwShaeTLi",
+     "6g4uLg2cG2cajTqeaUVeXnruHDmP7x6k8ggGDczBUYRJ",
+     "CHRDWWqUs6LyeeoD7pJb3iRfnvYeMfwMUtf2N7zWk7uh",
+     "FUopZJvyZtumroCbv6WJ9sr8Uwmdbcm1PPyk8BwHzkBv",
+     "GaQiRh5oWQjcfBj7kYjp1PH5yYgnWnNPwZD9sgdg2JBd"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-7 Squads v3 multisig: 4 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "Archer8kgiavM61GyusMzaaS2ft5sALtNsD1HxkUPMhy",
+   "name": "Archer Exchange",
+   "project": "https://archer.exchange",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "6iDEEhGGMoj9J2h6re66g14T3fvAKRT7tm4VXGPP9HKY",
+   "deploySlot": 473788104,
+   "txShare": 0.0077894171367177,
+   "txs": 145,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "2dmbEaXZCwNi3dVfVLpREqJZRLFdQw9LgFs9Nbt7D6uS",
+    "vault": "Hfj4HDxLqdj4k9FB3eZeURf4sZtu3w9aJMRfctmXR66P",
+    "threshold": 3,
+    "members": [
+     "64rtMdcdaXsKQxyRbsaG3DNLzxM6GEu54Y73mye2qb1g",
+     "6ufgQL8fSLemFidtw4PYHQmeM56X3BvXCBNYT7arJa8E",
+     "8LDxdqXLA68KYVpc7j2qCB5jzk5EUuYT52R8hunYW2gg",
+     "AUDiVubQYnt1gyXMxdY6DCHUZLxANSVSfLwfmP2j6CZ3",
+     "FrRoG6dTbHNXaZhCZgUxn66puVJtF3qCmZzEwPKrbFFb"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 3600
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-5 Squads v4 multisig: 3 forged Ed25519 signatures replace the code after a 1h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 3600
+   }
+  },
+  {
+   "id": "HiP3dRdEbzPETVLrwu7Mht6G3XQkPVF6dUgXtDFeiRvH",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "MibMf9ARczxe42gsybC9PQ6Prq7rUBMFztGk5cEDZXY",
+   "deploySlot": 482465861,
+   "txShare": 0.007735697018533441,
+   "txs": 144,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "HiPQa5C5dYArUDSDcQsxc7yGnDqmZe97ALsqT5gbvA2h"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "2PJsJs6uV8KsEvP1Yw2zbFRe1YY78qeLxwtb7sC9Ejvz",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "EcdivEvpZ8aRQdWp8c7rxo9nSca3xioqWiBg4FcAit8T",
+   "deploySlot": 481638332,
+   "txShare": 0.007735697018533441,
+   "txs": 144,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "HAeMBLFtdqnRnKhb8hJsXEzWBjvFfcXy3bbnMmEW7QHs"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "hydHwdP54fiTbJ5QXuKDLZFLY5m8pqx15RSmWcL1yAJ",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "HyNaFx5UqGrAJMdSdUvD3wWCAaeSupdsXqMxcPTLhDMn",
+   "deploySlot": 436144640,
+   "txShare": 0.007681976900349181,
+   "txs": 143,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "6km771wAtWmH16R8fsRp8zEUduDFPF1vtEXWTx4buiWZ"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "B72M6nyCLFgWiJtAN4naUTminMiTmyGcEqQHXwVeRdht",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "BcgzhPUCshtvZ15oYAVd8FQg9bFYdd6Q9K8yJEqdnAQU",
+   "deploySlot": 479582221,
+   "txShare": 0.007091055600322321,
+   "txs": 132,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "G5N5xrumrJe75DnndRBoqAhpLYRZTnRabMJjgJF4UUE2"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "Gze1bbQ44mDQj8CzsLappXwJ5cRYpAqWtwpNp9D2Bi1P",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "EdTFEGtM8EaJ6ERnn4ExK48CqKZgp4dDcrpAcJWwEJMz",
+   "deploySlot": 482254309,
+   "txShare": 0.0069836153639538006,
+   "txs": 130,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "YjN3D2QAGER5NwvELoribSPDujWdSdZKhdT2ZnziDWi"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "Gpo37B5d7U9esuRezX2KKnm15Z43GDGcpwBVmMFDna72",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "Zy6FY4kpS9EkrW5eAVsDuqXi1GatjQQ9ZRbfuPycVFG",
+   "deploySlot": 471439191,
+   "txShare": 0.006822455009401021,
+   "txs": 127,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "Cr3mpHCdtSibJxhXWGY79Hv3QCvpffn9iRFLmf5LEMC2"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "2ejTrhzUZeyyBPJ3YgH9sszBD51oEkQ9CbcAgRCdp9wB",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "5rxR7Ln1fnkADaAzqf7ohs4JQcWgjM1VWLTejqHfj8cr",
+   "deploySlot": 478626913,
+   "txShare": 0.00660757453666398,
+   "txs": 123,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "abcdEvoXux3WaRi8RBujiNuoXmrXdVZTFcY5cuPgS2L"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "idemJL67fKhpev5vKcxHrosuVyTat6wVC9sFfoPVg3Y",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "867w9F9H6osThimjnL1gCPjxogXnHgiPS6bNipt17Zz2",
+   "deploySlot": 277912288,
+   "txShare": 0.0059092130002686,
+   "txs": 110,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "7HHzTgYoa8fyQzp3mUFKUJwcEEfe49v3T4TNcKvJpN9W"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "HKHbVGGPJCbEkbY8Lg5kqdda3Mo8BJqUYaXqyPBaxy3m",
+   "deploySlot": 481940158,
+   "txShare": 0.005694332527531561,
+   "txs": 106,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "EBMvMMdJHB4JR8K1pG8UgnnAR16jhrLFfNfuTZwUjtcZ",
+    "vault": "9uo2iJKJkmiYwy5MrkrbGQXbPqwHXqvQaUqxhCkowgsh",
+    "threshold": 2,
+    "members": [
+     "6HZvJRfNP1TKihppNAAYL6WmqUTbbXtqq7Lb48bftMtL",
+     "ErwESyaczwC6CkQDE6uv3fJJQVJKP48LoXqYucqNFZoy"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-2 Squads v4 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 2,
+    "steps": 7,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "DZNTS5ujuiyx1mazqCPdYPzEyE2VrTPPb6QbqBUftJbY",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "AN5Lxaxwaaekr3hTUPb8Rzdhdj7CBywC4iodAsgjcvnr",
+   "deploySlot": 454578020,
+   "txShare": 0.005479452054794521,
+   "txs": 102,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "BXe3MSPaMYuKu8sPHtYdkjTqhLwEeheiVQBWdPMLXS2E",
+    "vault": "EpKvr3GkNLTwJQzgrbPpBzp7GTYk8tmZjBkYrHNY22dR",
+    "threshold": 2,
+    "members": [
+     "uybUJEGuXhPUPeUDzYBSQkyNKHZDpKLddiTajJDGKHA",
+     "3eJpHKn23u5cc9JQyRc8j3DtuZSuKXR1YVbuLwTapwbo",
+     "5XVZqYhegPEy7X3ZKYonoD9HzbHjtjysnKHezs3XvWrm",
+     "DjP41ed9htNC9KB4K93B4uMaXER1g4W2DU6f1JYQEYFj",
+     "FydY5vzWo3Ld9S5VFanWfP1gbMAEsCvASErwFHmFQHBg",
+     "HgeUaaw2WN9J2cp2kqtvmPQBE2hnMjAkSWfnLNDEAwNc"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-6 Squads v4 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 2,
+    "steps": 7,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "6mYsy372k5esqy7d7BGXTFimYzDNAGbmd87fPF9p6BiN",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "4g5ULpDuyGnaN5oVWwNcf7uUEtKuBrZ6wwR2VEF21r2X",
+   "deploySlot": 481315375,
+   "txShare": 0.005318291700241741,
+   "txs": 99,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "CCGB3BwgST6721MQ66tWDrcXjq4Re3Y4SLa12XHWu2Cj"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "2ygRa2JZreUe2iQsUzySxGSM7LoLSuFkS1EzsSGK9Bd4",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "BmfgL1jsXet7aARCszy8s5Eckz123o6AnNHoasJnLWBu",
+   "deploySlot": 478035857,
+   "txShare": 0.005210851463873221,
+   "txs": 97,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "AugRRWGeFBBiSc2VQQdF1Fgqe4d9co9dFnaZZmERFMYB"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "noopb9bkMVfRPU8AsbpTUg8AQkHtKwMYZiFUjNRtMmV",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "3RHkdjCwWyK2firrwFQGvXCxbUpBky1GTmb9EDK9hUnX",
+   "deploySlot": 154177312,
+   "txShare": 0.0051034112275047,
+   "txs": 95,
+   "ranked": true,
+   "authority": {
+    "kind": "pda",
+    "key": "F3S4PD17Eo3FyCMropzDLCpBFuQuBmufUVBBdKEHbQFT",
+    "owner": "11111111111111111111111111111111",
+    "note": ""
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": null,
+    "line": "Controlled by a program-derived address we could not trace to its multisig or governance. Every signer path to it today ends in Ed25519 keys.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "FD1amxhTsDpwzoVX41dxp2ygAESURV2zdUACzxM1Dfw9",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "25V4gCuC42YJK9SEt6AsDmoUXoSgGarPUJwrpCgX3kUi",
+   "deploySlot": 452043128,
+   "txShare": 0.00504969110932044,
+   "txs": 94,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "EFgvbbrD8E5nRiHWJK4Pe8V9LbHyLLqeTvoYFzk86MXE",
+    "vault": "6zD6BAcY5xoSvPhbFz9sxPtGeMPTBFtRcjJUoegXsSMd",
+    "threshold": 3,
+    "members": [
+     "7HmEQP854fuqzRN8FgNXMU4PkA1HGz6ZiDAoSjAbFBHH",
+     "7KTTWRt1MpTzVn3pEYxQQTFTBAQiEMKTMbJF717cXCcR",
+     "AtJ8dyq5aSw834poyTiCXqTaGVFGy9kRVmviLN1si3zz",
+     "BDbksKYryFU4qf6DyHRTQwB9S8R2uYQbWJ2WRY1yAVYZ",
+     "DPvTNd3cYvQmfqgyHG2Xsy9HrAdw32CwSqruUnsFiRga"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-5 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "6MWVTis8rmmk6Vt9zmAJJbmb3VuLpzoQ1aHH4N6wQEGh",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "FiXYZMyNEKhyGwopQrGZc7tpRt5XZfuEZ5MknwX84wqQ",
+   "deploySlot": 482489354,
+   "txShare": 0.004995970991136181,
+   "txs": 93,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "Ac1L91VbVvS5CsMNNN9rfg2dmzErnTSBxdhnhbJ52bSB"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "HipFvDe8YeZ4WP8MFUoo5YefNv7JzKkiiBT1wnFZq9pC",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "AezRyp86RZpHTfDpyku9wo7tyguyaUNmiQGfT5wzSPYh",
+   "deploySlot": 481190432,
+   "txShare": 0.004673650282030621,
+   "txs": 87,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "2DJ4W26cACLXbf1bpxE5Uau1zLNa6BsUK9mxZd7am47F"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "SAGE2HAwep459SNq61LHvjxPk4pLPEJLoMETef7f7EE",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "BdFGXDzSiDm4qZhr5GBDV7PGrP1ZAKLiHMYimonzeAEk",
+   "deploySlot": 448117202,
+   "txShare": 0.0044587698092935805,
+   "txs": 83,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "BWKW6EBpPYerZyzeb4vHd4P3tfkr4Ryg29cC9iMFc7KX",
+    "vault": "BVJESvrDeXZcSX5UVdK2Tt57Lur9gyakgCfdX45pVQ1V",
+    "threshold": 3,
+    "members": [
+     "zmNnYKpP24cPt66RsM1ahbyhHh2CyCRXNfewojmLp7y",
+     "2VR6As6YWizrJ2fdAzXxuhPHB961oLHnf1eR2TC6VSdi",
+     "4Y39BsqT3QrGBxSLAPNBXvdzVXXzKp7MaP1snUVLSgX6",
+     "5c4Tg6DbYMFttct9KUEu1QdKhEVpdibKuXQcikyK64qd",
+     "HDfEmEpHP4vdBqkrPbG4CnHRhmxizoSRw8byis9wVvW8"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-5 Squads v3 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "3TK9D8aoBFYjYZtKCjciPrVrRStsnvo7KmpcJqDavpaU",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "7UnpT4Zk1kWzKszWkX58jToMXAXayUXghKvjQD67yQA5",
+   "deploySlot": 482065286,
+   "txShare": 0.0044587698092935805,
+   "txs": 83,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "8vfidczMKnpCvL9vPWQRqiNAdPeRJUWksbirM2KzERhn"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "phDEVv4w6BcfkLrLNeXr8HhhgQxnxziVGXpGPcaadMf",
+   "name": "Phoenix: Eternal",
+   "project": "https://phoenix.trade/",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "4YU2rBTJw4J8khuNDWEq1T8tuTukGJ28c3fiLPp2FfJM",
+   "deploySlot": 479531819,
+   "txShare": 0.004351329572925061,
+   "txs": 81,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "BUqQwPmEZ8vormnD8PjfcFQh6pGwpyW1ohr26qfiMTGb",
+    "vault": "GhcyhaiSvr6Sd9FDp5Bpe4LT4ny4WqZfwZEvnFxAgMgE",
+    "threshold": 1,
+    "members": [
+     "7MzXzugRkKcH1JWkMuf66qP59BJRtw94NHZR4LuAzP7",
+     "4UTMV7zipJhC1VT5GACfTiaLCCBSDcEaaZzEMGaSW5XA",
+     "57BffiGLUo9rUwAKVEGNruetzXMms41ycriH7Pn2cbpt",
+     "5mvmuUfHCEYRJqb9ogwKrDT7XJMqvbjmeAwyMHxAeEWU",
+     "6BFp9EY4CUUfH3v9MPgAxuqnFvFEN96EUUQRYnrG8Zg5",
+     "DLAjkp9yNEmuSzCX3EmnX1X7AWcwZFtrbLcWba2Ehe1Q",
+     "EJ326n22QeFgB7NWhRnk9wsf6V3MZ2anq9EVvkCtDTzZ",
+     "EVuA2sfr2a1xgCjLbXmSZM5X1DMJSrZNPXxxZChLyTxS",
+     "Et1hxiyNF4D82PWN5RZQPVpTq1j2hYHoQgzPschUgED3"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "1-of-9 Squads v4 multisig: 1 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 1,
+    "steps": 6,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "Ku9WHfyZYTHuPK3WTSTXBaCrLb18sR9dqowAHwpTkkn",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "F6WK2LzdZswC3qJHFKYQquDBTg5sSUCnAg4LT1mxJ4Kf",
+   "deploySlot": 481530891,
+   "txShare": 0.003975288745635241,
+   "txs": 74,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "3EdcXCK39kWdpDUxGSYQr6X2HuzwotAd6Kb8LQrs1989"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "BPodLBws7bPeqyCPhXuA9hchrqnB7CdLViVmay5VB9Vc",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "CxfRQ3WPg48YfmZD4szx6iYRWT1NP18kQrj8f7GoTgkQ",
+   "deploySlot": 481546054,
+   "txShare": 0.0038678485092667205,
+   "txs": 72,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "3yYArBVSznSzxTBFU7rUqimsZh7JWJh784KPqT1TSp5g"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "E2uCGJ4TtYyKPGaK57UMfbs9sgaumwDEZF1aAY6fF3mS",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "G9V7Lrxg94NNr29YQFUgzoadZUsxeaBKaF9AKRngA11",
+   "deploySlot": 437615466,
+   "txShare": 0.0035992479183454204,
+   "txs": 67,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "FSEA9duG2HCxfNqXxEeAZY3WiekefpnUUVE3LS5anpeD"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "QuaNtZsgYRe5Z9Bk4LZ4cTD9tbkVoyCNf1R2BN9bBDv",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "7mcuRHpxz7umw9qi11ZybbiDtQu9AjWMb563Yrnam6BW",
+   "deploySlot": 476593172,
+   "txShare": 0.0034380875637926404,
+   "txs": 64,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "qtSTQb8FwK27pGSJMUXE3vqAN8doEVWAbvSxUPQhCCg"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "HVi6VyyLvTtFTA8f8atavxVjUKi8WjmnydfKgoZKzt7H",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "ELutPAby4G8bkU4GLJJuo5ZREJ2UamhQd8CejjpbiGo4",
+   "deploySlot": 479091080,
+   "txShare": 0.0034380875637926404,
+   "txs": 64,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "AXmnRBrNtYYyyo82cLBBhnWJ7o1iqNLZbuEVpDB3V666"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "ECrRpKfjfCzE74wke1ogVtbvNftJsB42HwtsrZULA7tp",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "HVtQuohCa2SqntuS8fst5LpLNZj9a5GNLGiT9hxB7q5N",
+   "deploySlot": 481458031,
+   "txShare": 0.0033306473274241203,
+   "txs": 62,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "FA5b5NpUwE6XVrkqchmpEXKAEvteJywy34vQBXeShV8q"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "6RCmQ8XMQCJnPbNDQa8U9ucAS9hk4tXQeps96V7p6aRY",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "DVQDdcJY7q6hMjBCeS8rooJmG6BKG481XxzZhVbQQXoN",
+   "deploySlot": 467206920,
+   "txShare": 0.0032232070910556,
+   "txs": 60,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "BauGNkMB1MsA8BGSPB3h3b6UHx4kwwKyDkpALd3wPpNp"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "MEViEnscUm6tsQRoGd9h6nLQaQspKj7DB2M5FwM3Xvz",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "6e1x3suTHvzC3DPZR3jCXjDvKFjc9A2SGk99TbjkLPDP",
+   "deploySlot": 481503491,
+   "txShare": 0.0032232070910556,
+   "txs": 60,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "SMB6JY59jr4JJCDdSt5uBD6DPEYX7VFKKJbCubvHV91"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "pytd2yyk641x7ak7mkaasSJVXh6YYZnC7wTmtgAyxPt",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "Bvr6VWREUEvwef1VoFJm6sjL4tXmg35N9rbW3YttkMhb",
+   "deploySlot": 330575503,
+   "txShare": 0.0031694869728713404,
+   "txs": 59,
+   "ranked": true,
+   "authority": {
+    "kind": "pda",
+    "key": "6oXTdojyfDS8m5VtTaYB9xRCxpKGSvKJFndLUPV3V3wT",
+    "owner": "11111111111111111111111111111111",
+    "note": ""
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": null,
+    "line": "Controlled by a program-derived address we could not trace to its multisig or governance. Every signer path to it today ends in Ed25519 keys.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 34,
+     "readsIxSysvar": 34
+    }
+   ]
+  },
+  {
+   "id": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+   "name": "Raydium CPMM",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "DMawCQzbgNTmbzaESc7o6pvL1KAeetY8zA7jNpzntHhU",
+   "deploySlot": 463522946,
+   "txShare": 0.0031157668546870805,
+   "txs": 58,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "tr8rgazUrZzgdkfc6Q622nVJHMMzh29trdBE2uBHb4u",
+    "vault": "FytDrVzDybM1TwFQPGb8qaxZR7dBCzNeqT3vtQsceZQK",
+    "threshold": 3,
+    "members": [
+     "4aky1VxQ92ToCKvFtQhj7XbjKH4okmcHHNHDx4RriVgz",
+     "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+     "AZEvpc6RqVWt5uS1LiAXw9ann6bKKDwFBTCgZVWR2Zna",
+     "AaUu9okTZ9wUBTSYJ3QhXp7ssxGbabsAbyTJ91orVUUq"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "4Qv3mbzcq1bKmrhGG4voS3EemfPd7f838FLUU7wBHSyi",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "5nwhhTNQ9iqMU4xTGryQgFJ3JG6qzgkxcPs1pm4VGykR",
+   "deploySlot": 481376218,
+   "txShare": 0.0031157668546870805,
+   "txs": 58,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "8yCHuKAR9y3THE35esGNJ8ekKrwDE8zZDkzjW1EyRNJv"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "BoobsBSMpFRBA91sNwKLYShRRQPH5GjoCH4NhLUt4yRo",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "EmRWYAHgTmNU81vrKZN9RkDLpHAr3PegJMzYQ9D8biWt",
+   "deploySlot": 477331167,
+   "txShare": 0.0031157668546870805,
+   "txs": 58,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "9YKcsXxQHqTbFEy7k3EjUaZ4oHcCjnwTPEqkMLNQS7VH"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "8ZkM1BNwh2ttak7zsC9DP2QHXqZaMxaZ6ryrpQe1G6C4",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "CgkRfPiL1grb4i3ET2HVJJZnajUbPga4EpVhVfKrg4sW",
+   "deploySlot": 476954544,
+   "txShare": 0.0030620467365028202,
+   "txs": 57,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "8zMuLt43vkGgjkBvAxCo4zX1Ze87Y6ARsAagK75Fwnf7"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "SoLS1k73b1QeSMCGZETKKFKGnv6AfNajrsb166CJZSj",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "6wRKde6qsqgjZWKJKSKq76pHVd9EMgRQQ6vsscMQvtbZ",
+   "deploySlot": 482214302,
+   "txShare": 0.0030620467365028202,
+   "txs": 57,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "FfAJbv3prDQUybTNkS3EGaoSbkkbSLy1Eahe5MMxMG9t"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "5WoHFfKRctqySZBoXeR3e1kb2T5yQQedmRxoPmUgEuFd",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "A39Efbo5jEYYsGsLTJ3TAdX111FiUvzhEftRj5JucS8q",
+   "deploySlot": 482422025,
+   "txShare": 0.0030620467365028202,
+   "txs": 57,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "8UsWdtW5kjKSYqJx6Y4ssVMdDVUcw1gBWrzav8cMzoqp"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "BJpmo5NJgDG8MxFaGvmPEwpMeeCEfKb6DidxyZ22nXWS",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "DotLuSq6p23QdYcpq2cNTKo8ayq3FtaFmCSAQaUY5W1k",
+   "deploySlot": 471617460,
+   "txShare": 0.0029008863819500403,
+   "txs": 54,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "F8fCt2PQxdsWfYKGmaFiAd7xdCwCmENs6Ej9Vxh6ppvr"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "DRVSpZ2YUYYKgZP8XtLhAGtT1zYSCKzeHfb4DgRnrgqD",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "6DCXx7tbchQXv7WUgQ1u9STwPciWnwgyWU6DQitnLhh",
+   "deploySlot": 475835000,
+   "txShare": 0.0026860059092130005,
+   "txs": 50,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "7wC3J1RREEZEcPmcBepj415D8miEZkJbk4NMCk69ED9Y",
+    "vault": "6wdzUdicUXrBKhAJpZtmYVNq1tvopU3i8zVG383Rw24g",
+    "threshold": 2,
+    "members": [
+     "DsZHCJSSX5MZBeEf9jNRsCT69hrNBWs4rpnsD5g9i3m",
+     "6yeEtvvSyC9dhf8bEPZfUjs1xYz6YiWhziAA4k9EpFjs",
+     "BmtSRW7ALtyRAvwt6ZaBiVsTQTu8gHjvnVcwGR4PbWDL"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-3 Squads v4 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 2,
+    "steps": 7,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "HADRoNbLovyqhCsocfYQYB7QdfCAAinN9HTePvBCVDQ8",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "DbikM32staSRcDqU5aGacjeBMLeuX8i4fQyJPFJC4DYU",
+   "deploySlot": 473102168,
+   "txShare": 0.00263228579102874,
+   "txs": 49,
+   "ranked": true,
+   "authority": {
+    "kind": "pda",
+    "key": "wrEKphuVCu1HmKFy4Syagj7hhTZcpZqF6B193wacXZK",
+    "owner": "11111111111111111111111111111111",
+    "note": ""
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": null,
+    "line": "Controlled by a program-derived address we could not trace to its multisig or governance. Every signer path to it today ends in Ed25519 keys.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+   "name": "Kamino Lend",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "9uSbGW1y9H5Av6H5TKxQ1wnFApSq2t3oEpfF2YfjDQGA",
+   "deploySlot": 478596751,
+   "txShare": 0.0025785656728444803,
+   "txs": 48,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "6hhBGCtmg7tPWUSgp3LG6X2rsmYWAc4tNsA6G4CnfQbM",
+    "vault": "GzFgdRJXmawPhGeBsyRCDLx4jAKPsvbUqoqitzppkzkW",
+    "threshold": 5,
+    "members": [
+     "5ggs2vd1csz74YMCzxesmcUEd3ycYFKAW6kfyttVYwBv",
+     "6vkzAQLAERW5RKHX68ZCDxWxW77T8dMqYUYMXCe6ooMC",
+     "7tH1k4PsMu3sNUYJxD5ezxhAmYYXyVVZz5c3dbaxcvUV",
+     "8g2PMddbKrqpPtd74pWM16xnDwtpKtkDJNDsQ9cWJZAC",
+     "BEUTwDjLNoXvT26J9CZD5A1Fsr9WF2UXdcUVZuy4zQ3d",
+     "BMGYmN1hG8evD3pvy1Rk41bFUdGGVP5fYJbh2JHMonqK",
+     "CmJywvWynJAiADsgTkVWu5BJus4ru2SP1PnfBXvThrxZ",
+     "DFheUjWj6BL9CuF8gAYfF6TgrbrruTTCc3vE6Ajn1gyK",
+     "G8fVffcHt3n6DkjSdYj47xWe55QjFsL4P5zhQ9RXFuPa",
+     "HrKa158AuSt2QtDWnvr81qdgBZjJ7MJGkaQ8D7pZeYMj"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 86400
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 5,
+    "line": "5-of-10 Squads v4 multisig: 5 forged Ed25519 signatures replace the code after a 24h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 5,
+    "steps": 10,
+    "slot": 482529794,
+    "timeLockSec": 86400
+   }
+  },
+  {
+   "id": "ora9cnKGkXTpdXekBBEgWW3txYgHWQPb7jXgJXGkiRt",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "ESY8ZJfuXEdnbKVa3qzjSDz43QYqVE7RCJ1GW9VrxCvy",
+   "deploySlot": 482260204,
+   "txShare": 0.0025785656728444803,
+   "txs": 48,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "36KNgf34jekLBC6L3BfmVgKJiJALGnMdGZVFN8MSG39o"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+   "name": "Raydium AMM Program",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "A7ZG7ByDi8DpzT9Ab7CiXhvgYTJQmaDPJkMDoPitaCQV",
+   "deploySlot": 445763204,
+   "txShare": 0.0024174053182917004,
+   "txs": 45,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "tr8rgazUrZzgdkfc6Q622nVJHMMzh29trdBE2uBHb4u",
+    "vault": "FytDrVzDybM1TwFQPGb8qaxZR7dBCzNeqT3vtQsceZQK",
+    "threshold": 3,
+    "members": [
+     "4aky1VxQ92ToCKvFtQhj7XbjKH4okmcHHNHDx4RriVgz",
+     "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+     "AZEvpc6RqVWt5uS1LiAXw9ann6bKKDwFBTCgZVWR2Zna",
+     "AaUu9okTZ9wUBTSYJ3QhXp7ssxGbabsAbyTJ91orVUUq"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "HpNfyc2Saw7RKkQd8nEL4khUcuPhQ7WwY1B2qjx8jxFq",
+   "name": "pancake-clmm",
+   "project": "https://pancakeswap.finance",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "66S4Bs8HVyaPdQ5JGfKixEZMf5CczcfnLGgGYEKnvi3Z",
+   "deploySlot": 432564695,
+   "txShare": 0.0024174053182917004,
+   "txs": 45,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "DPCdAZRq6mmyTXdTsvk7GjqoEHLt4iosdnD3sTXjojUc",
+    "vault": "Em3wKQYD83ph9LmSt6xBZeB9DpozT55AcGa61EYxHRVh",
+    "threshold": 3,
+    "members": [
+     "pcssCTbZ4jBpVbSo5DrXHy9Ykc7x5Cou2avbgbUPLPD",
+     "9RbQNnt81WGnRm9441xuNMda3F2Npp37LehjaHzYhSjt",
+     "AXQrHW8LK2kCPCtEobZq3TFCyhH26N3F4yS1LswbeWfP",
+     "BER4meEuCL4kkCmFJ5MDWbFu8G5go2ZZRa9usmZ4jgJh",
+     "CdMA9zG3rTrQf8wMVEtwWaWWfCAQro3nT1tDLRgHdfad",
+     "Gvpabqv3YrXswtsrUszVHxsDntSLtmXZUscaDh7B2QPi",
+     "H3S6To3rJf4H6q7239wDiBTZEd8VSwgmY95oT9SJ1d1x"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 172800
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-7 Squads v4 multisig: 3 forged Ed25519 signatures replace the code after a 48h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 4,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 172800
+   }
+  },
+  {
+   "id": "MNFSTqtC93rEfYHB6hF82sKdZpUDFWkViLByLd1k1Ms",
+   "name": "manifest",
+   "project": "https://manifest.trade",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "G92J4ZFggKZ9LbsQ2zBpajRvRto7ed7uRuJJqWsX4BhJ",
+   "deploySlot": 479472220,
+   "txShare": 0.0023099650819231802,
+   "txs": 43,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "6o29zFofTxn8nM5o83JTY12G3cGgFy7mrtM2Cp3GQJXg",
+    "vault": "CDFU8tEWsVU2ZMiek57Sgk3Huha2yBNcSHLAts3V3Cbf",
+    "threshold": 4,
+    "members": [
+     "Nr1mkhH23YeqiZb6ud6Q3g5v5WUijkC3gCyFEziSomz",
+     "5Fd2yK9tarLDq2jvquBvUjMyUZ4MCugusHpkzS1QQYzf",
+     "8826ndfVMWxwjBePaj5uaiE1T6g361HET8KUQsTMGH1f",
+     "8gRhNWo5gnabZhwamJEfkond1Y19953S6ccKwwD1NAAq",
+     "Ftn7WmSpshPX4zQiUSbqCJQRNECN8t8G8QkV4vYkcKdF"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-5 Squads v4 multisig: 4 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 4,
+    "steps": 9,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "8J2njBaReTfkohiLkinXGvJ2Hn55e9gp9mC4nCnd32d2",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "GDt3mrqZDRpV3ZNPDqHR1bT9bEximShfV8fuPCat1ygz",
+   "deploySlot": 482347891,
+   "txShare": 0.0023099650819231802,
+   "txs": 43,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "BVC4Qop72ibMJhky8zEAAiJMg8YZwoDFAUUkvQV2ZCtm"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "SCoRcH8c2dpjvcJD6FiPbCSQyQgu3PcUAWj2Xxx3mqn",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "5TXQj77qXxFR4USAwkR3A5LQVnXyPxWCSUutj8R1fwdp",
+   "deploySlot": 464463313,
+   "txShare": 0.0022562449637389204,
+   "txs": 42,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "6km771wAtWmH16R8fsRp8zEUduDFPF1vtEXWTx4buiWZ"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "term9YPb9mzAsABaqN71A4xdbxHmpBNZavpBiQKZzN3",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "Dw3aPJma3ZaaRgTorVE2scvJtArdQuM2WjTPZXRYwPt6",
+   "deploySlot": 479776851,
+   "txShare": 0.0022562449637389204,
+   "txs": 42,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "EeLHwt68owbcHGZPtj8V1Rf1vzNok4fU8k5bLm4iEAu2",
+    "vault": "5oJNGGDxGGTt2eXuwaqtuM1AXqvWg7dCs626QnYC8xDn",
+    "threshold": 2,
+    "members": [
+     "fbxzaABbi29g1EqENDEtLL5J4cn15ZFuHmrpWB56NKf",
+     "5KLg1UDDQ5mFZxsNEzfqnCRFzvzZTMf3LmmD353QAwVc",
+     "5T51iwvqnqb4mMbsHiSHpLMHSJtRcGdntME9Epqr5G8k",
+     "93MT2HVvUUZNXh9j7U5RpqKUaypBBp4vg799hAqU7bxq",
+     "9exGjTceojS8JnVAskuzov7sd7sVjaJ5FRUPuU49aYVc",
+     "BwjpaoGgmnufkumgRFZaXKkQ4xoRgTjLY4oRjCP4ck68",
+     "EcUHiQhBLCM9SRod3MCTSeerkxCa4WTdi7iMxm2iGtKT",
+     "FFTtep5Nv2T3TEq6ZedqCwjsaxtHVaJ9oyUExiACgzLP",
+     "GVqfvWUHWPsWQzQApRSpk2bjfbiLun63B4eYR9WqVw2s"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-9 Squads v4 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 2,
+    "steps": 7,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "9NU8FTgXRPmf1KBfPsaRPx8hs9j416zyFZ62UDVVSxCY",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "2E3ifvqaihpa9W9iZsDcD6hD5DXxjyxxwrEtLSmt6FVW",
+   "deploySlot": 481209422,
+   "txShare": 0.0022562449637389204,
+   "txs": 42,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "93Hobd4ihEZwKtQQnaaB8wtXPZUodVysxMpDsGjx8Cfr"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "B3Jsr57ZGFqvWRrkCxT5fczwGBJ7rrXeRJK9HMEUNqPT",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "4n8JT9q2nvpHjZiupJHWKA5BAa7oHTcTNWcnk5EJ595M",
+   "deploySlot": 475767446,
+   "txShare": 0.00220252484555466,
+   "txs": 41,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "7NxRKVgvtPoj7QBpcJ7PG7EgHqEonQ2Cz9uGQb9D2k9Z"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "D1igAa8jmx8d1bFCK52Vb74etsVj9DiVLpXcb4WGPAvT",
+   "deploySlot": 481667164,
+   "txShare": 0.00220252484555466,
+   "txs": 41,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "CjoV5B96reuCfPh2rRK11G1QptG97jZdyZArTn3EN1Mj"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+   "name": "Meteora Dynamic Bonding Curve",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "HUfnSSiJxgspQm6C1rkqv6L3XgVtn7AESApgCQpCXCYh",
+   "deploySlot": 457502600,
+   "txShare": 0.0021488047273704003,
+   "txs": 40,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "CoEsykatDegLB7pcMJia79JSriDdi71nPnjgeSfw623k",
+    "vault": "JADaUV8kvDpDbJr55wxXJHVaBS3VCj8thZZHjfeuCVLd",
+    "threshold": 4,
+    "members": [
+     "2zCDP8kxALyd7G86r4tDE8WrQBdLaUnfpSCwr7snSBcF",
+     "3TgZadr6GVAeFAJSpQcYDy4qnwr3ujNFMkJNkLK2VvT5",
+     "5unTfT2kssBuNvHPY6LbJfJpLqEcdMxGYLWHwShaeTLi",
+     "6g4uLg2cG2cajTqeaUVeXnruHDmP7x6k8ggGDczBUYRJ",
+     "CHRDWWqUs6LyeeoD7pJb3iRfnvYeMfwMUtf2N7zWk7uh",
+     "FUopZJvyZtumroCbv6WJ9sr8Uwmdbcm1PPyk8BwHzkBv",
+     "GaQiRh5oWQjcfBj7kYjp1PH5yYgnWnNPwZD9sgdg2JBd"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-7 Squads v3 multisig: 4 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "prediCtPZCttYMvm2W3PtxmMxLmT1dtN7riU6Cxh6tM",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "24MQ2BoH9Qa71SRNLpzVoZUJeoQc6igyFbgq5dAYRzFa",
+   "deploySlot": 474014577,
+   "txShare": 0.0021488047273704003,
+   "txs": 40,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "EX8Yout2u5avwqiUXzPFBZuj5vUp7WvSZ2SKFfz5MPog",
+    "vault": "6YrRV52Eq3qmWYyMsq9Wn3kCTokk1xYQJgpKQTWrKj7b",
+    "threshold": 2,
+    "members": [
+     "6HZvJRfNP1TKihppNAAYL6WmqUTbbXtqq7Lb48bftMtL",
+     "ErwESyaczwC6CkQDE6uv3fJJQVJKP48LoXqYucqNFZoy"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-2 Squads v4 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 2,
+    "steps": 7,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "BYUt9JAatQezrHCHDr9MHuSgdH6oefQJ2htEkPLdWGzY",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "968NVdDNRGjBwhvyne6bcxv92196MPu4EmJQXzFfnXZG",
+   "deploySlot": 481096102,
+   "txShare": 0.00209508460918614,
+   "txs": 39,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "FdzTJLnwQzK5Qdr3RHAwhB3Vhm5sMLKqT7fNChhx4ky7"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "MantRCCmk1RtTuLQZfJ7KVQhECoUsavXdhzQdWfd3QY",
+   "name": "Phoenix: Manticore",
+   "project": "https://phoenix.trade/",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "2QmPwqsTi7YLLwmavqSnVfEDjMV3jBdijkzyn8nAGb3z",
+   "deploySlot": 475871312,
+   "txShare": 0.00204136449100188,
+   "txs": 38,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "Eq2cke33VYoMpunvbMdeCi44PLX7RLzttgFibvvUjvpc",
+    "vault": "GPgADQrhzGoUgLqxsZMKvSpwcLaJFVTq6gEixKhmcwpm",
+    "threshold": 3,
+    "members": [
+     "57BffiGLUo9rUwAKVEGNruetzXMms41ycriH7Pn2cbpt",
+     "5RPc1wFyVv6yzcZ6SMLZvsvfX15aKiguuqJh7BJvRPD8",
+     "5mvmuUfHCEYRJqb9ogwKrDT7XJMqvbjmeAwyMHxAeEWU",
+     "6BFp9EY4CUUfH3v9MPgAxuqnFvFEN96EUUQRYnrG8Zg5",
+     "8FJbQMvy41YfuKcYFWADYfAqSHJd7UwuWKpVmM4FuHU3",
+     "DLAjkp9yNEmuSzCX3EmnX1X7AWcwZFtrbLcWba2Ehe1Q",
+     "EJ326n22QeFgB7NWhRnk9wsf6V3MZ2anq9EVvkCtDTzZ",
+     "EfmQ37LAZ8KdRaaGHeNbDQnreoaEzCcCFRUpUZf7uoFC",
+     "Et1hxiyNF4D82PWN5RZQPVpTq1j2hYHoQgzPschUgED3"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-9 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "DHV4Kqg4j2RfkUMWfhKeSBwC6Xyh8bXRaQRqhZb5Js9W",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "9rga3gsVHFuG1kAWq3e1S78fopuNKoDriwZqxrynsxBE",
+   "deploySlot": 481119697,
+   "txShare": 0.00204136449100188,
+   "txs": 38,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "FexMDUvAEMgfK33wmoofS9t3vEB9AN4xboTrxoHiYPN5"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "CcmRKTuZCGJBWQwMHvDYApBRvSZNHqGJXkznqpDTSQUr",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "GLUNCNC6JMZfH4kmCiD24DMArJEGWahfqb6EoHfE4Ram",
+   "deploySlot": 471409928,
+   "txShare": 0.0019876443728176203,
+   "txs": 37,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "43b9q6LXFnLzfAXn3zzgyoqnHFj3VQfEYtbevTd8Ako6",
+    "vault": "2Ef85QR7xrGJPdSvFcDz6X9ctqUoSptpi4vsnejpPAZQ",
+    "threshold": 2,
+    "members": [
+     "daxsSgG4iPvhxWr2jrY76HKtRSjWjQLFveKHdmZKJFc",
+     "3C7JPdhBqGPHWZBZjYhv5hvJxYcEqNvBego7hQDvRA4X",
+     "C4mKjpouf4JQkrJA1yp91Fp6kbdHwHHq9o4PhVL3N4sf"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-3 Squads v4 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 2,
+    "steps": 7,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "PhoeNiXZ8ByJGLkxNfZRnkUfjvmuYqLR89jjFHGqdXY",
+   "name": "Phoenix",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "2myyNegEA6pjAHmmEsJC6JdYhW51gwxQW7ZCTWvwaKTk",
+   "deploySlot": 231433470,
+   "txShare": 0.0019339242546333602,
+   "txs": 36,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "6x3BDkL2n7VjBWxRD95EsbQi2R2E4zxrvcz1VA6pihnK",
+    "vault": "8mv7G3fJq5a5ej7E14vgcSGeQKH79emjU9fVfuhyitEq",
+    "threshold": 2,
+    "members": [
+     "rah35AmfuiVJg5nZGx9hBzRefuupovsSWNJYE9UPkgh",
+     "8JkToMSDA5qo6Q4ZCM5u697cAmnimVNrwUXXB9Dz9AzA",
+     "HDssbweGxefXxnw6y9DzPzX2XGhDYSRPFrekM3hXguJX"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-3 Squads v3 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "MktiyFj9mVdLQgj45AXvJdoaHvF9PkuU1UmA2uwPJWM",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "Du5E5to48qXdzHTSQqwoj6rR6uMFPhKQZVQHG1LrcuNq",
+   "deploySlot": 478715587,
+   "txShare": 0.0019339242546333602,
+   "txs": 36,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "UfSM2ZFRMeurGs1gqrMREjZDyzPweUY9Wt67BMVeo8j"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "261eMUSHi6432WL4KbRDiZacnw9HqJLXeWRvN4iJXWW1",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "AxhhMyMHreQeCyhqXS8XrQhrGukX6o2eoe17iAW4dskE",
+   "deploySlot": 475047419,
+   "txShare": 0.0019339242546333602,
+   "txs": 36,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "2xPyW1VKsJSRW5xuDQm39VECGqsbtRBWSEPHTqwZCD4v"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "okxHJ2MSs2qyGHpoTTYGPTefbVkDFUkqYCL2PdnqPzQ",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "3fVuVTWyW9an2xWKsqgaugi18v7FEyoqvYCCbaWDnJ8p",
+   "deploySlot": 399988887,
+   "txShare": 0.0018264840182648401,
+   "txs": 34,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "NYndUPpbRzp8N2n8J2jVmNRaCgVXdW5VkG1utdd3d7D"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "EHbpdi8WraHgjcQebkPTjgRQEHUhiayDr3SXFyc2uPpr",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "8tmmTiQB7o4eAoNsw1c8dxg84kLmnJ4LKeKrnNJuS6VY",
+   "deploySlot": 480184852,
+   "txShare": 0.0017727639000805803,
+   "txs": 33,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "Eey8UArTXGSvFw5i6vWM4Gnn3hExb36M33owVeVBLkqf",
+    "vault": "E74DE9Cvt6VtM32fL3BNr8fQMUcJucJDNBhsWPGgxKnJ",
+    "threshold": 3,
+    "members": [
+     "BWFRe9kzYPE4saS1mZaPTSsAiDGVPvhk5hkgesg3TYRZ",
+     "CXaWreqbFRsQvabLahTTy8vkCG6hiWa3k9rxnkSP9JiK",
+     "DfcpAmN7egv5p5VZUv34GuxrhFjVnSfN5MNrZe2RRGTd",
+     "EwDkSh2y9ZkU9ERy2odsXxCM4jdhF1mooctT2neu8Vtk"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "BUoG3r8m4PXtvUocAocW3vj89nXfJbfvQf4HDoEswYfV",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "DvaCBViKBQUe9VETe91L5iGsTirqozX2g6SQEaKTyTKx",
+   "deploySlot": 481223409,
+   "txShare": 0.0017727639000805803,
+   "txs": 33,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "5U7Cf4wGfwZobfKmvvyQdxfbUVHpqvr3rryu9rWxfsVc"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "pyt2F414BA6dPttK6RddPZUdHfapoBN24GL5wbrPCou",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "9nxngQjxBGUZ3ajfqoTrpiuDBVfztXCQVDuWDAw52Gew",
+   "deploySlot": 417825281,
+   "txShare": 0.0017190437818963202,
+   "txs": 32,
+   "ranked": true,
+   "authority": {
+    "kind": "pda",
+    "key": "6oXTdojyfDS8m5VtTaYB9xRCxpKGSvKJFndLUPV3V3wT",
+    "owner": "11111111111111111111111111111111",
+    "note": ""
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": null,
+    "line": "Controlled by a program-derived address we could not trace to its multisig or governance. Every signer path to it today ends in Ed25519 keys.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "rec2HHDDnjLfj4kE7VyEtFA1HPGQLK33259532cRyHp",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "3UV7w2yTaqVcUAbWm1KUXdcE1Ziw8CfyyCpZvhKFkPfX",
+   "deploySlot": 417825260,
+   "txShare": 0.0016653236637120602,
+   "txs": 31,
+   "ranked": true,
+   "authority": {
+    "kind": "pda",
+    "key": "6oXTdojyfDS8m5VtTaYB9xRCxpKGSvKJFndLUPV3V3wT",
+    "owner": "11111111111111111111111111111111",
+    "note": ""
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": null,
+    "line": "Controlled by a program-derived address we could not trace to its multisig or governance. Every signer path to it today ends in Ed25519 keys.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "goonuddtQRrWqqn5nFyczVKaie28f3kDkHWkHtURSLE",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "124gUYwjVnJQ4sJsFug9gHPzPLEtwCbAQC5LkbaDgx9s",
+   "deploySlot": 479652230,
+   "txShare": 0.0015578834273435403,
+   "txs": 29,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "2D6zmpZbSFBWfV4auCcP4WvpxoJPXLhT5KZpN81srJ84",
+    "vault": "BBvfpKqYovhzEjS4Ch1xZXFdxkaoUiXsujR9kgN1t8iR",
+    "threshold": 3,
+    "members": [
+     "35g6N2Q1RRHaSbfsydurWr4qbBkJhY6zrqEM2zsbyyKL",
+     "44GfB9qgUJxPydDtp1oqPRvGcLrrAkepwZa5ifMhenX3",
+     "76xvAxEczhbrF7MDgF2GTGw18tCsSVWiwR1jz4CXBMn3",
+     "HQAdM6yj3EySx94n8emdDNzpnzpnPKZ7BW7aPwRL38Hp"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "DoVEsk76QybCEHQGzkvYPWLQu9gzNoZZZt3TPiL597e",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "4QRRLV8zvwvWDgPNWYXffcMLTS4M6UFCuj2pPMA1tg5D",
+   "deploySlot": 477638233,
+   "txShare": 0.0015041633091592802,
+   "txs": 28,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "AxkJ8oH5aDu4ZRWfsujPtxdb6Vhq4gDehpoReBgrUUSm",
+    "vault": "5myNNmEmPm3UAnJ2ggLEpnTFb9t9Gk8369wKw6n3uAKx",
+    "threshold": 4,
+    "members": [
+     "3ZR4gMzciDHZudi5e1evdESKZuCQEE9QNHLkMoRsfDxQ",
+     "89FnbsKH8n6FXCghGUijxh3snqx3e6VXJ7q1fQAHWkQQ",
+     "8orpmxSAiVjHWBL3JDvdQtQUT4yYMDkPA72vW2cTVjiP",
+     "BYidGfUnfoQtqi4nHiuo57Fjreizbej6hawJLnbwJmYr",
+     "CHRDWWqUs6LyeeoD7pJb3iRfnvYeMfwMUtf2N7zWk7uh",
+     "CiMjzccrF3SGZr8EoXMN7k5j6zJhQB1g3ajXmjmLuRoG",
+     "EhJqf1p39c8NnH5iuZAJyw778LQua1AhZWxarT5SF8sT",
+     "GGG2JyBtwbPAsYwUQED8GBbj9UMi7NQa3uwN3DmyGNtz"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 86400
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-8 Squads v4 multisig: 4 forged Ed25519 signatures replace the code after a 24h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 28,
+     "readsIxSysvar": 28
+    }
+   ],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 4,
+    "steps": 9,
+    "slot": 482529794,
+    "timeLockSec": 86400
+   }
+  },
+  {
+   "id": "REALQqNEomY6cQGZJUGwywTBD2UmDT32rZcNnfxQ5N2",
+   "name": "byreal-clmm",
+   "project": "",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "6YDesqidNpd8H4pWThk3yzT1aYaHLK4XYDXJcwbgMxdq",
+   "deploySlot": 473252785,
+   "txShare": 0.0014504431909750201,
+   "txs": 27,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "dPjB4DUfpMLnboHZpnTvgfToG1qjtvDK3CFndJXMeEK",
+    "vault": "EmEa9b4yGffixdeFQ9zoyB3V5D9PZAbcE79mfwXb3bhs",
+    "threshold": 3,
+    "members": [
+     "g94kNB3Unbgr2tJ1CzoXL6MPwifRp6hQnaRCMrVekBs",
+     "41SyYBUEWbjwrkHD3FZxQXKBjHhAbP1zg23JKnX254mk",
+     "6m8SrCrkNr8cZxeS4cHSBHiTYJJenUaWxwBfkzyA6oJY",
+     "77a9PjLyLovCVXD8mwRGMwcWSAH2pm3d8WeSSSKQd9Wq",
+     "7FoMm9R6TNHSrRbN5vB1EQjVfDb9hXv6RgK6jXXjcFXZ",
+     "CqaQVPfE92JeZNJLgKgP6U92zVstfvdCP1dvKc8goj6V"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-6 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "6CGuhbeBqQTzQCvfwzWj2v3jfezJk74enQD987CocoD3",
+   "deploySlot": 481746992,
+   "txShare": 0.0014504431909750201,
+   "txs": 27,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "rootxdXb45RtCNAkAGxDwB9oHHhq7CKJEKyQs8LQwhm"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "yoLovHV5eT4DNPMG2Bu1NLmq8nVygEAPrNT1Rx6vWFA",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "86FJSZxQwcyUdWBzVknsfwm3qCVwK3Z7ocBXLVoSxA7z",
+   "deploySlot": 482150209,
+   "txShare": 0.0013430029546065002,
+   "txs": 25,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "2sDCnerxEhvvbF1ng8kToXkS6Ng3fw34DZ7ecUifXjyj",
+    "vault": "38kXoYG4TUH12phg3VctzSi43ojdd9GMfPZ6HQLvymxT",
+    "threshold": 3,
+    "members": [
+     "4bPwK4EywbkroipMFqnkJpzCphwx9wfAnMpb7AKrkwPZ",
+     "B62tb5x98CDoUwUfRZ5yRaw1nU8z4DUgRiWHPxrwtKJe",
+     "CiMjzccrF3SGZr8EoXMN7k5j6zJhQB1g3ajXmjmLuRoG",
+     "DpdqqjF2zsDegCCEepwajkCRsY6eRmKUsxsu5UL24V5x",
+     "J4UDBrEQ5eh4ttjFkK6VhFit9Ap5oW1gDtwK5sG5KABx"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-5 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj",
+   "name": "Raydium LaunchLab",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "D2QX47Tv2uhNNwFcnLCyJtLMZ4WGmc7eXxvyEmD6zNUh",
+   "deploySlot": 478594274,
+   "txShare": 0.0013430029546065002,
+   "txs": 25,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "tr8rgazUrZzgdkfc6Q622nVJHMMzh29trdBE2uBHb4u",
+    "vault": "FytDrVzDybM1TwFQPGb8qaxZR7dBCzNeqT3vtQsceZQK",
+    "threshold": 3,
+    "members": [
+     "4aky1VxQ92ToCKvFtQhj7XbjKH4okmcHHNHDx4RriVgz",
+     "7W4mr6bHDgF1euonrraAF8easT5G6tEiRJdyVqNpu6tn",
+     "AZEvpc6RqVWt5uS1LiAXw9ann6bKKDwFBTCgZVWR2Zna",
+     "AaUu9okTZ9wUBTSYJ3QhXp7ssxGbabsAbyTJ91orVUUq"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "Cargo2VNTPPTi9c1vq1Jw5d3BWUNr18MjRtSupAghKEk",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "BswLV8CQ3aBQujQDekZa4EaXJUKdxdwjDEmXLgRESb4V",
+   "deploySlot": 258006208,
+   "txShare": 0.0012892828364222402,
+   "txs": 24,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "BWKW6EBpPYerZyzeb4vHd4P3tfkr4Ryg29cC9iMFc7KX",
+    "vault": "BVJESvrDeXZcSX5UVdK2Tt57Lur9gyakgCfdX45pVQ1V",
+    "threshold": 3,
+    "members": [
+     "zmNnYKpP24cPt66RsM1ahbyhHh2CyCRXNfewojmLp7y",
+     "2VR6As6YWizrJ2fdAzXxuhPHB961oLHnf1eR2TC6VSdi",
+     "4Y39BsqT3QrGBxSLAPNBXvdzVXXzKp7MaP1snUVLSgX6",
+     "5c4Tg6DbYMFttct9KUEu1QdKhEVpdibKuXQcikyK64qd",
+     "HDfEmEpHP4vdBqkrPbG4CnHRhmxizoSRw8byis9wVvW8"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-5 Squads v3 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "8EEHNEBURwSoFvenv6hEYo4fyaVzNJM6dfnS4phJiESd",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "8TEYahjFVDxPvz6HTwiiiPs8ckzw5wQJTP2YDA4nkcCW",
+   "deploySlot": 481527030,
+   "txShare": 0.0012892828364222402,
+   "txs": 24,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "Fq1BLu5KafzapG9YiR7acHCnoQ7VwHBRpyVjBBmM5Btz"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "CoREENxT6tW1HoK8ypY1SxRMZTcVPm7R94rH4PZNhX7d",
+   "name": "Mpl Core",
+   "project": "https://metaplex.com",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "9ZC25KLUrfgSoFVgjE1rrydZBbZns58UXi8A8ZhTdGfr",
+   "deploySlot": 455005931,
+   "txShare": 0.00123556271823798,
+   "txs": 23,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "EADFTJ9b6yPAqyRjhz1scirvWhggMSWTt1BgBjKgm5wT",
+    "vault": "bfQVv6niKVgEURYqQ1beJmiEQQN7MrvLRvk3mZGFubb",
+    "threshold": 2,
+    "members": [
+     "1bVQoxiubT25ofRvreojSjq49wFe68B38PsjqjZtfuo",
+     "botTxAkJhuCtNNn9xsH8fHJjzTkcN6XD4dR3R5hkzV2",
+     "CVKRMGNTA7HJxBCQysLah5X3fVLL5u3858sNGyQsjNJ3",
+     "Cc9jMEUUuz6Ywo2Y9UEvBH8VRetduN6oeSwu5ShBnhM3",
+     "DX3T3rViYZHB6qudvEvf9LEyc7qznPVM7pYoGG1jbdQd"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-5 Squads v3 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "BGUMAp9Gq7iTEuizy4pqaxsTyUCBK68MDfK752saRPUY",
+   "name": "Mpl Bubblegum",
+   "project": "https://metaplex.com",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "BuBmqo7ehiQf5svTpw54air9bveqqFZQV9BjX277rqm7",
+   "deploySlot": 463294550,
+   "txShare": 0.00123556271823798,
+   "txs": 23,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "EADFTJ9b6yPAqyRjhz1scirvWhggMSWTt1BgBjKgm5wT",
+    "vault": "bfQVv6niKVgEURYqQ1beJmiEQQN7MrvLRvk3mZGFubb",
+    "threshold": 2,
+    "members": [
+     "1bVQoxiubT25ofRvreojSjq49wFe68B38PsjqjZtfuo",
+     "botTxAkJhuCtNNn9xsH8fHJjzTkcN6XD4dR3R5hkzV2",
+     "CVKRMGNTA7HJxBCQysLah5X3fVLL5u3858sNGyQsjNJ3",
+     "Cc9jMEUUuz6Ywo2Y9UEvBH8VRetduN6oeSwu5ShBnhM3",
+     "DX3T3rViYZHB6qudvEvf9LEyc7qznPVM7pYoGG1jbdQd"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-5 Squads v3 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "mnoopTCrg4p8ry25e4bcWA9XZjbNjMTfgYVGGEdRsf3",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "AqiaQQ7cbMKkypzEtRjp1SK2oV5bJELv4QoYCcPgNCMA",
+   "deploySlot": 339787184,
+   "txShare": 0.00123556271823798,
+   "txs": 23,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "EADFTJ9b6yPAqyRjhz1scirvWhggMSWTt1BgBjKgm5wT",
+    "vault": "bfQVv6niKVgEURYqQ1beJmiEQQN7MrvLRvk3mZGFubb",
+    "threshold": 2,
+    "members": [
+     "1bVQoxiubT25ofRvreojSjq49wFe68B38PsjqjZtfuo",
+     "botTxAkJhuCtNNn9xsH8fHJjzTkcN6XD4dR3R5hkzV2",
+     "CVKRMGNTA7HJxBCQysLah5X3fVLL5u3858sNGyQsjNJ3",
+     "Cc9jMEUUuz6Ywo2Y9UEvBH8VRetduN6oeSwu5ShBnhM3",
+     "DX3T3rViYZHB6qudvEvf9LEyc7qznPVM7pYoGG1jbdQd"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-5 Squads v3 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "mcmt6YrQEMKw8Mw43FmpRLmf7BqRnFMKmAcbxE3xkAW",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "EoHNeYc7mQJzb91fqLBtaMHiVdc4VcjDjZYZ7iCr9wFB",
+   "deploySlot": 339792668,
+   "txShare": 0.00123556271823798,
+   "txs": 23,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "EADFTJ9b6yPAqyRjhz1scirvWhggMSWTt1BgBjKgm5wT",
+    "vault": "bfQVv6niKVgEURYqQ1beJmiEQQN7MrvLRvk3mZGFubb",
+    "threshold": 2,
+    "members": [
+     "1bVQoxiubT25ofRvreojSjq49wFe68B38PsjqjZtfuo",
+     "botTxAkJhuCtNNn9xsH8fHJjzTkcN6XD4dR3R5hkzV2",
+     "CVKRMGNTA7HJxBCQysLah5X3fVLL5u3858sNGyQsjNJ3",
+     "Cc9jMEUUuz6Ywo2Y9UEvBH8VRetduN6oeSwu5ShBnhM3",
+     "DX3T3rViYZHB6qudvEvf9LEyc7qznPVM7pYoGG1jbdQd"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-5 Squads v3 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "HFn8GnPADiny6XqUoWE8uRPPxb29ikn4yTuPa9MF2fWJ",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "DuKtB88SQGJbow5jxmUSwgJWmC7zma8mX3Nodz1Gsjs2",
+   "deploySlot": 467682419,
+   "txShare": 0.00118184260005372,
+   "txs": 22,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "DDJGaWjVREXffoMe9nyvb1c7wpajLdh7fTnAb2giD9RM",
+    "vault": "4R33WT7isNgzALNyvpZKiZQARtZNAXarWB3prUbPkXX7",
+    "threshold": 5,
+    "members": [
+     "5ggs2vd1csz74YMCzxesmcUEd3ycYFKAW6kfyttVYwBv",
+     "6vkzAQLAERW5RKHX68ZCDxWxW77T8dMqYUYMXCe6ooMC",
+     "7tH1k4PsMu3sNUYJxD5ezxhAmYYXyVVZz5c3dbaxcvUV",
+     "8g2PMddbKrqpPtd74pWM16xnDwtpKtkDJNDsQ9cWJZAC",
+     "BEUTwDjLNoXvT26J9CZD5A1Fsr9WF2UXdcUVZuy4zQ3d",
+     "BMGYmN1hG8evD3pvy1Rk41bFUdGGVP5fYJbh2JHMonqK",
+     "CmJywvWynJAiADsgTkVWu5BJus4ru2SP1PnfBXvThrxZ",
+     "DFheUjWj6BL9CuF8gAYfF6TgrbrruTTCc3vE6Ajn1gyK",
+     "G8fVffcHt3n6DkjSdYj47xWe55QjFsL4P5zhQ9RXFuPa",
+     "HrKa158AuSt2QtDWnvr81qdgBZjJ7MJGkaQ8D7pZeYMj"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 86400
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 5,
+    "line": "5-of-10 Squads v4 multisig: 5 forged Ed25519 signatures replace the code after a 24h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 3,
+     "readsIxSysvar": 3
+    }
+   ],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 5,
+    "steps": 10,
+    "slot": 482529794,
+    "timeLockSec": 86400
+   }
+  },
+  {
+   "id": "Prism8hsRo6Ww5jiN5Zeh3YDPLZHqHduCPSAV7JF7qv",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "A7Ba222c5hmYMMi2kYkq1SFswLpN55YQEMFCcpXq1DBq",
+   "deploySlot": 480391024,
+   "txShare": 0.00118184260005372,
+   "txs": 22,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "ENqjFrPb6qXsVBwMpGQhxVz2YgnqYvWvo5dgo1HosT2u",
+    "vault": "CD8tBPUTZwoLb9G1KBZ4X4Q7zgrVpnc6hpX5dp8uBGjH",
+    "threshold": 2,
+    "members": [
+     "66RchxrYzP84NM5LiBUZHmbBmUP15QjqxsYH2Mk5JtHJ",
+     "ADMZMua3JqpSR3JGVEJLZxZJZZxXdZXXdZAZXvcHXASk",
+     "GnXBnvXxKEZP5ALZ9D5MeX55oVf3yfriTtfn7p1zSfWR"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-3 Squads v4 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 2,
+    "steps": 7,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "ESNiV2Zp8jq2D4eXiZhB26hAUY9heg8t6dFcYDp4uRVo",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "FjuKc36DE7qauDPrWV4gjyppTa1TXYMowL9fqcEt3tyk",
+   "deploySlot": 461792701,
+   "txShare": 0.00118184260005372,
+   "txs": 22,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "b1hn4LziRzkfd7qGPFZet9XTqrA71hdJ6sqrZR8tDmb"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "jupeiUmn818Jg1ekPURTpr4mFo29p46vygyykFJ3wZC",
+   "name": "Jupiter Lend Liquidity",
+   "project": "https://jup.ag/lend",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "J6Ry5yuy4Vp4kNa1PTGASiHJxZ8x4pgRPaJ18SmnqtW5",
+   "deploySlot": 453953579,
+   "txShare": 0.0011281224818694602,
+   "txs": 21,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "J3mJ3wz6xkVUk3T8qHnuAYNxsRH3ixHsryYNZAU2vG8P",
+    "vault": "4MsgBB5VPoTrUSp5XnfbViV386C1UnsTdifLBw33ZMSJ",
+    "threshold": 4,
+    "members": [
+     "3ZR4gMzciDHZudi5e1evdESKZuCQEE9QNHLkMoRsfDxQ",
+     "5tjChpn1rVdtXpE1vonj6npMPh1PELDfucASi1nmLKzv",
+     "AJLekDYVXfwPwPFcfYyyUrkmDGfeEdSdcm12Ue9wZkeY",
+     "BicFdNT7gfzuGKEoUDJi1hAKt9Ndtxs5yzVm5ctRfZY2",
+     "DEHuZtzW7ggqnQXvhvjNAjVmRU6H8DVdjeWNd5sd3tDv",
+     "DNH5KVzdrCthASqZFnzkzJ2eXPjUKpaWL4KMX5PehpN5"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 43200
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-6 Squads v4 multisig: 4 forged Ed25519 signatures replace the code after a 12h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 4,
+    "steps": 9,
+    "slot": 482529794,
+    "timeLockSec": 43200
+   }
+  },
+  {
+   "id": "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "CYJuSbxdEooBVTfxduFSPXzFjc97xvqBZuLusZ22vL6n",
+   "deploySlot": 476709614,
+   "txShare": 0.0011281224818694602,
+   "txs": 21,
+   "ranked": true,
+   "authority": {
+    "kind": "immutable",
+    "why": "upgrade authority set to None"
+   },
+   "verdict": {
+    "falls": false,
+    "forgeries": null,
+    "line": "No upgrade key. The code cannot be swapped.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "7TRGGNEt2sUhfmHvPZXy5nApSTVr31gh52ZLuJNSZKMT",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "831hk8P3uYQSoTsrbrxtR1MiSe1ufEJ5HcMtA4tetSj1",
+   "deploySlot": 464472465,
+   "txShare": 0.0011281224818694602,
+   "txs": 21,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "8ExgEG8iwHijxHFkFixHq4PHYDwsvJTywzVcBL3SBPZy"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "jupgfSgfuAXv4B6R2Uxu85Z1qdzgju79s6MfZekN6XS",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "ESoMWjdS6i8pMgc75SN4s1gNotRDtNLox4uCxk6udXqY",
+   "deploySlot": 430476301,
+   "txShare": 0.0010744023636852001,
+   "txs": 20,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "J3mJ3wz6xkVUk3T8qHnuAYNxsRH3ixHsryYNZAU2vG8P",
+    "vault": "4MsgBB5VPoTrUSp5XnfbViV386C1UnsTdifLBw33ZMSJ",
+    "threshold": 4,
+    "members": [
+     "3ZR4gMzciDHZudi5e1evdESKZuCQEE9QNHLkMoRsfDxQ",
+     "5tjChpn1rVdtXpE1vonj6npMPh1PELDfucASi1nmLKzv",
+     "AJLekDYVXfwPwPFcfYyyUrkmDGfeEdSdcm12Ue9wZkeY",
+     "BicFdNT7gfzuGKEoUDJi1hAKt9Ndtxs5yzVm5ctRfZY2",
+     "DEHuZtzW7ggqnQXvhvjNAjVmRU6H8DVdjeWNd5sd3tDv",
+     "DNH5KVzdrCthASqZFnzkzJ2eXPjUKpaWL4KMX5PehpN5"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 43200
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-6 Squads v4 multisig: 4 forged Ed25519 signatures replace the code after a 12h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 4,
+    "steps": 9,
+    "slot": 482529794,
+    "timeLockSec": 43200
+   }
+  },
+  {
+   "id": "mmm3XBJg5gk8XJxEKBvdgptZz6SgK4tXvn36sodowMc",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "E3A9ApoufYNVyaNkbGLhzBFPywmjF39vXTQYsHZ4H9eP",
+   "deploySlot": 303987844,
+   "txShare": 0.0010744023636852001,
+   "txs": 20,
+   "ranked": true,
+   "authority": {
+    "kind": "pda",
+    "key": "9GWPeu3cBfkGSEit6HMaAFKswoirxqgMqykMh7RVH2Bb",
+    "owner": "11111111111111111111111111111111",
+    "note": ""
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": null,
+    "line": "Controlled by a program-derived address we could not trace to its multisig or governance. Every signer path to it today ends in Ed25519 keys.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "4i9Z2N9zbMScC63eUGCmw5JrbZDv2dhJ3dstNtAcNjAv",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "CTWTH8Q3ad35zXgBGHyYm1XKfobDxogcvz27Fgi4rH8S",
+   "deploySlot": 482327664,
+   "txShare": 0.0010744023636852001,
+   "txs": 20,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "FJFceGkBg6ATd8sBKT5duygzV6tcaNehf5KHnXmd1y9A"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "Dsug6JqUcLJaTJCx7ufPREeHjnMakmVEAYSi5oaAEnzK",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "EFp7sxWnbbt67jvRK2pNEj7KjCqb2547Vt8krMDbeZZg",
+   "deploySlot": 453927078,
+   "txShare": 0.00102068224550094,
+   "txs": 19,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "2yMoQqQrtbhq3nQ3wFoQQawWS65qcqUXcwHEYha4rshW",
+    "vault": "7gZufwwAo17y5kg8FMyJy2phgpvv9RSdzWtdXiWHjFr8",
+    "threshold": 3,
+    "members": [
+     "3jmnhyiZvc3pma4sxThrGdUodyDFcd3AvvVMTQMfQcbe",
+     "4tbEe4AquJWyMh7f7yE5poFChhsuPbeGh7EHVQCvq2N8",
+     "GhsuheYZYG3KEBnGifZmwtkv8wVvQ1unSU2rKkpwZ9Ak",
+     "HD9Lpu4XhzZXSZKTL9ozddccSxMXuX8nwyZKLjDXKuc8"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-4 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "T1TANpTeScyeqVzzgNViGDNrkQ6qHz9KrSBS4aNXvGT",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "AJ6kePYqAgcFaYcNTYepy7y69HBHVaW3oGrVRSnSkwVC",
+   "deploySlot": 480347102,
+   "txShare": 0.00102068224550094,
+   "txs": 19,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "F1WZezmt2J1dSsXrQWrS2Umn9CYzPPR2eP3sunZrMX29",
+    "vault": "H92mY1R6CYDPpHjisrE3C7xqfgp7751f2R13aRoT4SbB",
+    "threshold": 3,
+    "members": [
+     "VmroV2xtoj3yP487d2qt9kjCVn4BcphEtvSMjfGpfgN",
+     "2GafqBhxF23cmRHN2cSHHoUcHZ1iDqzEn8Ayrkj34Csn",
+     "3TPczDPBfQpA6KiHSwYC51Qwzn1DJApVwqCK88zB69Au",
+     "3wLd4AUHQRB9DJrgP8Qwfp5fMh2SyAqj148d7qbUq8Lb",
+     "8voMjkW5B9GYRbPhjuoMSYyqiLvmozcRhSbmLHDMTtGk",
+     "DGLjmi6goG6yhaknmyurkfLas33BrJ2yuPhNndUsgTQT",
+     "EDae3XapMwETGSH4HrggdiKDSpX1bPjaRH2HoEWzkLT2",
+     "H93FtQBKFib1nUDchwNLRspgVEYpUw17D4Wo2SsXY5HT"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-8 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 3,
+    "steps": 8,
+    "slot": 482529794,
+    "timeLockSec": 0
+   }
+  },
+  {
+   "id": "7BAkoJjbd8g3fLChA8Nw7WDmhRiyccGz5pT2MzQBCrPg",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "AMqPHG8YUdTwWsWvpWsW3aNwYd3yftEjwDQkMtFBtv8b",
+   "deploySlot": 482151800,
+   "txShare": 0.00102068224550094,
+   "txs": 19,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "HSu2nMyiMtj6JyokqcuULEvpbD4HCuLyfah7gCPgkZrw"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "Point2iBvz7j5TMVef8nEgpmz4pDr7tU7v3RjAfkQbM",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "F9g4NtFsXyemP3QY3Uqspd9iAe5wLM2cfHtPDDDg6cwf",
+   "deploySlot": 276456997,
+   "txShare": 0.0009669621273166801,
+   "txs": 18,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 3,
+    "multisig": "BWKW6EBpPYerZyzeb4vHd4P3tfkr4Ryg29cC9iMFc7KX",
+    "vault": "BVJESvrDeXZcSX5UVdK2Tt57Lur9gyakgCfdX45pVQ1V",
+    "threshold": 3,
+    "members": [
+     "zmNnYKpP24cPt66RsM1ahbyhHh2CyCRXNfewojmLp7y",
+     "2VR6As6YWizrJ2fdAzXxuhPHB961oLHnf1eR2TC6VSdi",
+     "4Y39BsqT3QrGBxSLAPNBXvdzVXXzKp7MaP1snUVLSgX6",
+     "5c4Tg6DbYMFttct9KUEu1QdKhEVpdibKuXQcikyK64qd",
+     "HDfEmEpHP4vdBqkrPbG4CnHRhmxizoSRw8byis9wVvW8"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-5 Squads v3 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "GMgnVFR8Jb39LoXsEVzb3DvBy3ywCmdmJquHUy1Lrkqb",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "9nru9LVd5m4HPCyhfJwv4TAcKYPBjVnWdqPqSLRW8vvN",
+   "deploySlot": 467156711,
+   "txShare": 0.0009669621273166801,
+   "txs": 18,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "dgmgqBJi4DczjSWpv5QeFco8Q8JG3uiNsxXahKbAU4F"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "ZERor4xhbUycZ6gb9ntrhqscUcZmAbQDjEAtCf4hbZY",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "6PFxy3S1LF9juamK4y6bcf3AEdJ47CF9zQV3DbdtMgBm",
+   "deploySlot": 482391857,
+   "txShare": 0.0009669621273166801,
+   "txs": 18,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "UPgd1zNpfgYRRcudZyubhKPrrYKL7vKRmw25SR6qto5"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "Dkff41pZqcrfBssbh9uWH9AKKkRfKgMGfH737JHCx8tL",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "HykTtj9iATvjFXDGtjR4jzLnZEf7ntKVWNPhXX8Ram54",
+   "deploySlot": 479833605,
+   "txShare": 0.0009669621273166801,
+   "txs": 18,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "9GhsTJsb4Gvm3EhF5kZBmvzd6krzocLCQX9jY9rDuFmJ"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "6FDAtCkb7dsh9KHsrFDciSdZSPCHPoQq4BYpsBbgd1Jj",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "Ej3GotoL8yzgFtW1LneYpR3AbwmapJU3e7KNwrn6v5Km",
+   "deploySlot": 482029249,
+   "txShare": 0.0009669621273166801,
+   "txs": 18,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "mMPnvjginmakg1kPNJaPARizWfbVzWpJ2Yb16Ue5R8k"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "6czwK2EXtbPZazHstX7AGcYP7Y82hUhyKEoDSY3mwdpz",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "52tweUsek8wtg4sbpRDEMt8ZWZff3V1EZRZ5aNo7djDc",
+   "deploySlot": 481210666,
+   "txShare": 0.0009669621273166801,
+   "txs": 18,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "99S8F6PW5fKd9sBv6XzUD2DrvSPaCCFPLXCSD8ZsD65m"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "24oHPnc33cr6FUEBS6uNhowT5LthURNQrG86eDz1WjKA",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "47C6KeDbsSqzPrSKuKoVsE5kk1xNHvka2bicVv7WLXyf",
+   "deploySlot": 482225175,
+   "txShare": 0.0009132420091324201,
+   "txs": 17,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "HvKXM13g6eoQHvVWZ7fqiFJqpD7HjFNoMPedcqPshFGg"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "6nXeJg2MFqZsqCNoWdMTNxUvfaZk7m16qWhssbqeWUJq",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "CHwMtvH2BLmqALt3x5MF1ktyZ5buRqmmiVJCRXCj49Be",
+   "deploySlot": 481254077,
+   "txShare": 0.0009132420091324201,
+   "txs": 17,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "5p3sFFVvxjDhA2dyEvM9W7ZtMhvMfSSsU8up6cjJwXS9"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "FRMiX94PWHbndvySq8xyRx185GvPeggUeKaLmZgVdd4",
+   "name": "Fermi v1",
+   "project": "https://fermi.trade",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "EMGzJcQNA8Ua7wMtkMmBoi1WBMgvUjQREkGdHxjeP2S7",
+   "deploySlot": 482142193,
+   "txShare": 0.0009132420091324201,
+   "txs": 17,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "2DdpNWCrd5QHiLmkADtomoA4ojVdhQ7hSsBX4jZ6jjg3"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 13,
+     "readsIxSysvar": 13
+    }
+   ],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "DQdsmQiC9cR123pievQqXoxiExczd97D8Nxpn9cE9jjE",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "HVmFJtczEGjQNVgcTh7g5Uyhb8TMpq3Aak5jAS3XraUD",
+   "deploySlot": 480320261,
+   "txShare": 0.0009132420091324201,
+   "txs": 17,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "8FsxfMM46Z6mQMEsoDybzBRzuxDw8bsrVV8fopuyJJZP"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "9wSqsJYiPeNYmNNj2MkGSPPHDyZqxpYcRn2y9suiL1WY",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "Abxqv12L9RidGnCbUKAXjMTFgVcEUc9e5EhLWmS8kFzj",
+   "deploySlot": null,
+   "txShare": 0.0009132420091324201,
+   "txs": 17,
+   "ranked": true,
+   "authority": {
+    "kind": "missing"
+   },
+   "verdict": {
+    "falls": false,
+    "forgeries": null,
+    "line": "Not an executable program account.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "vELoC1audYbSYVRXn1vPaV8Axoa9oU6BYmNGZZBDZ1P",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "HkRf36jvUB32dnHjHqpMnPcKJhUP2TUKJTH7RDTifJm7",
+   "deploySlot": 474089752,
+   "txShare": 0.0008595218909481601,
+   "txs": 16,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "7qipzLR9j1JcvdxE1XJEFgvoyFmgBpgw5hMdHBMPcJtM",
+    "vault": "8jj7zJgdr5bDndc7evM74FMGwzLPmd4u4QxNzFi1BMai",
+    "threshold": 4,
+    "members": [
+     "prpHJmuXnqdaz92tBVdwsqmqyhqPLuq5Km35a5QWco3",
+     "7CZffT9hnZtCz1paZiP6pb7GgsFLAN9rAejxuk2MBoKc",
+     "9jZyScVnafYtT8RLCxKJXQPYfvPXrGfTBM6ruGZXH5bR",
+     "9m11XZCWVmcU2ZHoG7VfaPxHBZoJSCRK3MPkTa3BSGRT",
+     "DMzKQsLNyyxz5Qy6XTpUrmvKS9jYxHF1izM2fAsbVuuc",
+     "F9zc8HRzUgVu76hizRD8PL3svtpuk22Ei7FLYvHWAxpG",
+     "FDwWm1wxofzbDHgWcDjYU5ojEFYEgsQWLycqSaefXgoC"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 3600
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-7 Squads v4 multisig: 4 forged Ed25519 signatures replace the code after a 1h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 15,
+     "readsIxSysvar": 15
+    }
+   ],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 5,
+    "steps": 9,
+    "slot": 482529794,
+    "timeLockSec": 3600
+   }
+  },
+  {
+   "id": "HbPEwwAbEqbTJ3H8gJc7VYw1VB7ZMTRAm5u1QvQiUk4E",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "DSFRoqU494WfGKYKzL6oXqyRJrQ3JgW1ZGY2dX4vJMv7",
+   "deploySlot": 382442132,
+   "txShare": 0.0008595218909481601,
+   "txs": 16,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "FkiBhvvAGHNqyeNGsC4JrfSDdqvyaqKZR18hnYoha2nA"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "GKybPT5ZzV5NgkXy1Pa8Bnu14MS7euEtK8j9zWHzYJpx",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "CsPkn8HXQyp9z5BsqkVyjrwS2RRwUv2SrfNFgkYeFwtF",
+   "deploySlot": 359696220,
+   "txShare": 0.0008595218909481601,
+   "txs": 16,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "86EJy5M6QyF2uVqVDRnd4FVZRud8DZWQfKqkkyTH2sMS"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "Send9wszHjEiS3hwKcPeSLsPRu5Gb62iCrJEcG4Mq3b",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "EKywV3PcRnkzeMtBnFx6HGkucwaCCC8U6UDPe2iQZR2H",
+   "deploySlot": 424009621,
+   "txShare": 0.0008058017727639,
+   "txs": 15,
+   "ranked": true,
+   "authority": {
+    "kind": "immutable",
+    "why": "upgrade authority set to None"
+   },
+   "verdict": {
+    "falls": false,
+    "forgeries": null,
+    "line": "No upgrade key. The code cannot be swapped.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "BFYBPr47FWWcH13tQBAei8zCKkyb7mJdSrG4RdM51ePa",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "DVp5bqyp4oFTBACepnPoupbae3YNvPBi4pvCEBYhkSwX",
+   "deploySlot": 482404410,
+   "txShare": 0.0008058017727639,
+   "txs": 15,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "AsTFardcJxVMuVAaVRgP5KKnBADCZxorXpFonhjK3WLm"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "D3JGiTfCCqGxqKEEPjR7burcm1DeXZka7J1UGxgn8v5b",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "BEwVKorA48nMY42B6UozsACzFbyzwLJMfLNfotJmqLA1",
+   "deploySlot": 459492060,
+   "txShare": 0.0008058017727639,
+   "txs": 15,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "3YpJEvYaZN9caGpSfAdNTgNEQDkj1e6bqfuYmf1gpphV"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "C7czDHdCNhC3b5seLcDpc8zNoxacp5ipJUjMma7Bn4fY",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "3RHkEGYTTwxBeL8zqHAsFoWbUzZxyKbVz8HWq1vZAA6F",
+   "deploySlot": 476454301,
+   "txShare": 0.0007520816545796401,
+   "txs": 14,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "qiJVPKNkfbKNzry2CT9BiH5vNdAohz7zQHzoec4uLvY"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "beamVVkNmKeXcuZ6zLpC9eM5YgVyAn4Z9xdPrz3gCW2",
+   "name": "Loopscale BEAM",
+   "project": "https://loopscale.com",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "HeLvSLkub7mexFKiAfVWR1ERtXZnMYiByRPkdpgAxXKf",
+   "deploySlot": 473418431,
+   "txShare": 0.0007520816545796401,
+   "txs": 14,
+   "ranked": true,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "C4awuufiuL8DNT5wMDP27HneKKqbgynrsbCa4XYGSuPk",
+    "vault": "DwBXwJDZ4Av4miT62sEssWJUinkzwkmPPB4Fg3fKEfft",
+    "threshold": 4,
+    "members": [
+     "LoTy38EiLYg85rWq5okYjNwzQECGbYa6uPcJPj8MHu2",
+     "bs1PuRvB9rBBZkryBjADYvxc2qYh51EVW2fsb1uTiBN",
+     "stnD32KEQkgA7LTVNprUPBWXt86fstt1sdUiwUUJH4j",
+     "4NJCNincafwMMwXhzK2CgokUJpLxaanZYEPK4avm89jj",
+     "6M7BQ6cChvcS6mpm9zyKKSquawdj1Hf7izXhrutK99HV",
+     "A35RFXLpbadJLA4t4rhhTgcvcKS3z271B71EnUcpLsaZ",
+     "BZGpLwdMAUGAUd7ohr2JQdQU8sboVZfgAHFbfWL58tuC",
+     "CyNKPfqsSLAejjZtEeNG3pR4SkPhSPHXdGhuNTyudrNs",
+     "FmoQf6t1fxNhvzJ7iVyoiue5C8JuhkLxpp6it9jAkkua"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 86400
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-9 Squads v4 multisig: 4 forged Ed25519 signatures replace the code after a 24h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "squads-v4",
+    "replaced": true,
+    "forged": 4,
+    "steps": 9,
+    "slot": 482529794,
+    "timeLockSec": 86400
+   }
+  },
+  {
+   "id": "HDw2E7P8X1SkCyjvoGsfBGAVUutKcj874bXjHrpVYrVL",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "9hLWdeVhSG9ufuQFA5d6zUoZ6qXoMRWrS8i4HGFHnR1x",
+   "deploySlot": 417825233,
+   "txShare": 0.0007520816545796401,
+   "txs": 14,
+   "ranked": true,
+   "authority": {
+    "kind": "pda",
+    "key": "6oXTdojyfDS8m5VtTaYB9xRCxpKGSvKJFndLUPV3V3wT",
+    "owner": "11111111111111111111111111111111",
+    "note": ""
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": null,
+    "line": "Controlled by a program-derived address we could not trace to its multisig or governance. Every signer path to it today ends in Ed25519 keys.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "4jTkDvg5bgmvvRbkJQYemSbea4bXzM5xgEFa2Zg8pn5P",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "DMRVvYWXhVzp7qaxQ2Vx8zceky6qYyAbwxjiTLMPD6ZV",
+   "deploySlot": 465732976,
+   "txShare": 0.0007520816545796401,
+   "txs": 14,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "zzzzrg57fdcJFaEnJRHhzpcBfXvr4g6Ryio3SAb2KAi"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "NA777pkN8YYSsQKk1zvwKgJmThtuWbmhonzJxRARQm5",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "AWnRMxit8W7EMfA4PjKYGtXpz9udza4ShTNK3pUaJrEz",
+   "deploySlot": 471916076,
+   "txShare": 0.0007520816545796401,
+   "txs": 14,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "BaE1dB5YrvrpbcoUwHnHFXAqVMJx8MkEjbvb698X7M7U"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "4HHhmKvQADRnEgQStMMWRJRxxxB4xbtW6QEJCP23sosG",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "5MN76q8NQbU6FVkQpTeMUn4imHFqmyH1VHhSY4nXdAcc",
+   "deploySlot": 471344852,
+   "txShare": 0.00069836153639538,
+   "txs": 13,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "kZn2QQ2JeGJfyHZgLMPMMuKo1tT148w1MJp1qpNGEfU"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "GMGNreQcJFufBiCTLDBgKhYEfEe9B454UjpDr5CaSLA1",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "8XZHPm7C53ykWpBW5Fg5CnP8dJ3AKfbjtnnSWni6ojAS",
+   "deploySlot": 482171305,
+   "txShare": 0.00069836153639538,
+   "txs": 13,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "dgmgqBJi4DczjSWpv5QeFco8Q8JG3uiNsxXahKbAU4F"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "6SrX78yMzcB1EhntimLEi8YT1j7a2rUexaxZkxTatfZy",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "BGBgR4SEzUxRjVqujnFmuPt9kQPbdRRBb96U6t3yai8w",
+   "deploySlot": 480387497,
+   "txShare": 0.00069836153639538,
+   "txs": 13,
+   "ranked": true,
+   "authority": {
+    "kind": "keypair",
+    "key": "4dqxpGSz2M9GphY1mPZhQKc5HT3SyK1ViEPN51gjS5mp"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [],
+   "forkProof": {
+    "method": "keypair",
+    "replaced": true,
+    "forged": 1,
+    "steps": 2,
+    "slot": 482529794
+   }
+  },
+  {
+   "id": "JUPVau1tSdENvv7KCwFY6Geer1a442q9mAfmaRXm83g",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "6biWaoX3EUdh33VBJUF74c8TBk8mCZx8g3YeZGTv2Sss",
+   "deploySlot": 479758767,
+   "txShare": 0.00016116035455278002,
+   "txs": 3,
+   "ranked": false,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "AMFttVPdGH2aS1GmPNgSYCzfj1jYK7xvfxuXzmcfsmHP",
+    "vault": "7vYZz8z6VAMyVb8SoSBBmyd5MivbgbxJnM6nih8Ms4ix",
+    "threshold": 3,
+    "members": [
+     "3ZR4gMzciDHZudi5e1evdESKZuCQEE9QNHLkMoRsfDxQ",
+     "9bBQhbTkshSDvQNy85uPCwaVhJeTVt6oinYw2yptar4z",
+     "DEHuZtzW7ggqnQXvhvjNAjVmRU6H8DVdjeWNd5sd3tDv",
+     "DNH5KVzdrCthASqZFnzkzJ2eXPjUKpaWL4KMX5PehpN5",
+     "ENULk8XacQUACM9eQzG5BdERiT6T7zZg3H93UyomkFxp"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-5 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 3,
+     "readsIxSysvar": 3
+    }
+   ]
+  },
+  {
+   "id": "PERPHjGBqRHArX4DySjwM6UJHiR3sWAatqfdBS2qQJu",
+   "name": "Jupiter Perps",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "C258LjtN8Q928yz2nJe5kwQycckGfWBSrhZBP2mTpLQt",
+   "deploySlot": 477642367,
+   "txShare": 0.00021488047273704003,
+   "txs": 4,
+   "ranked": false,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "AxkJ8oH5aDu4ZRWfsujPtxdb6Vhq4gDehpoReBgrUUSm",
+    "vault": "5myNNmEmPm3UAnJ2ggLEpnTFb9t9Gk8369wKw6n3uAKx",
+    "threshold": 4,
+    "members": [
+     "3ZR4gMzciDHZudi5e1evdESKZuCQEE9QNHLkMoRsfDxQ",
+     "89FnbsKH8n6FXCghGUijxh3snqx3e6VXJ7q1fQAHWkQQ",
+     "8orpmxSAiVjHWBL3JDvdQtQUT4yYMDkPA72vW2cTVjiP",
+     "BYidGfUnfoQtqi4nHiuo57Fjreizbej6hawJLnbwJmYr",
+     "CHRDWWqUs6LyeeoD7pJb3iRfnvYeMfwMUtf2N7zWk7uh",
+     "CiMjzccrF3SGZr8EoXMN7k5j6zJhQB1g3ajXmjmLuRoG",
+     "EhJqf1p39c8NnH5iuZAJyw778LQua1AhZWxarT5SF8sT",
+     "GGG2JyBtwbPAsYwUQED8GBbj9UMi7NQa3uwN3DmyGNtz"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 86400
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-8 Squads v4 multisig: 4 forged Ed25519 signatures replace the code after a 24h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "sa12qbQyuQqEaDcEqEPKmZEGTdzSMaqj87nKRYbE3QE",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "4f1G2xEgb2aBi5hCpNvZn7G9xEkj9fM7KK7oy2Q6nzvH",
+   "deploySlot": 473178485,
+   "txShare": 0.00005372011818426001,
+   "txs": 1,
+   "ranked": false,
+   "authority": {
+    "kind": "keypair",
+    "key": "CjoV5B96reuCfPh2rRK11G1QptG97jZdyZArTn3EN1Mj"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "secp256r1",
+     "txs": 1,
+     "readsIxSysvar": 1
+    }
+   ]
+  },
+  {
+   "id": "va1t8sdGkReA6XFgAeZGXmdQoiEtMirwy4ifLv7yGdH",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "FLeccVTSkRZcHzfqv2psa8i3B3YrgDkhe4UD9jGkB1ym",
+   "deploySlot": 407361542,
+   "txShare": 0.00005372011818426001,
+   "txs": 1,
+   "ranked": false,
+   "authority": {
+    "kind": "keypair",
+    "key": "CjoV5B96reuCfPh2rRK11G1QptG97jZdyZArTn3EN1Mj"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "Gz9o1yxV5kVfyC53fFu7StTVeetPZWa2sohzvxJiLxMP",
+   "name": "Sorare Transfer Proxy Program",
+   "project": "https://sorare.com",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "9aQWA8UfjCyRFZQ8aXysTKq4DXBhx71Mudg5h8w3dcWn",
+   "deploySlot": 468471394,
+   "txShare": 0.00069836153639538,
+   "txs": 13,
+   "ranked": false,
+   "authority": {
+    "kind": "keypair",
+    "key": "6uQzAdBPqBU1fr7DUYjmNWrugdaABy5vqP2CWjMSzeFD"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 13,
+     "readsIxSysvar": 13
+    }
+   ]
+  },
+  {
+   "id": "ARmavNtb6xs7SpH3geahw434fwTrVw5BSvJf36CAbWKB",
+   "name": "Imperial Armada",
+   "project": "https://imperial.space",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "2DD5z2YttYSFRzaTrmgTvAE6pixdHVUYkjfa5wR1Zps3",
+   "deploySlot": 481541268,
+   "txShare": 0.0006446414182111201,
+   "txs": 12,
+   "ranked": false,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "CxhEXCG2iBxj8UEWWL72T4UsmJCfRiVwJZhN3FntCvr7",
+    "vault": "AvnjAe6rFSwwFyhZCVgmsmqkPHLupJqAQnzN3QHad2gs",
+    "threshold": 2,
+    "members": [
+     "7bTs5wPWR8FAdTNGTYL1Gn42K7DAwDmKN7GNrim6VRtD",
+     "BHMv9C1uFxTrjzMco4q7ZJeg6wcSn4JsmpXHXSoRqbEG",
+     "HZ11BSjWtLnJfMdfTUXXwLf93zVVp8VAQbr1iZCj7wgi"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 2,
+    "line": "2-of-3 Squads v4 multisig: 2 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 5,
+     "readsIxSysvar": 5
+    }
+   ]
+  },
+  {
+   "id": "ovrcstVamzt7KC6bnFsLS72rfYW47ji562Z6fKk7Soh",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "ANDmTkPfotPpoS5tPCWbBM4qJtDdt6B3S9t1kBT4cvni",
+   "deploySlot": 447216140,
+   "txShare": 0.00021488047273704003,
+   "txs": 4,
+   "ranked": false,
+   "authority": {
+    "kind": "pda",
+    "key": "2FveVRwkpxNcmvBdru3wgXM2NH1dQTDoU5pDvH1g5g69",
+    "owner": "11111111111111111111111111111111",
+    "note": ""
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": null,
+    "line": "Controlled by a program-derived address we could not trace to its multisig or governance. Every signer path to it today ends in Ed25519 keys.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 2,
+     "readsIxSysvar": 2
+    }
+   ]
+  },
+  {
+   "id": "jup3YeL8QhtSx1e253b2FDvsMNC87fDrgQZivbrndc9",
+   "name": "Jupiter Lend Lending",
+   "project": "https://jup.ag/lend",
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "3zB5SLYJoqDPN21s54MCkLeDPuMKQH9vNCSaZKSWTZZd",
+   "deploySlot": 453954884,
+   "txShare": 0.00010744023636852001,
+   "txs": 2,
+   "ranked": false,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "J3mJ3wz6xkVUk3T8qHnuAYNxsRH3ixHsryYNZAU2vG8P",
+    "vault": "4MsgBB5VPoTrUSp5XnfbViV386C1UnsTdifLBw33ZMSJ",
+    "threshold": 4,
+    "members": [
+     "3ZR4gMzciDHZudi5e1evdESKZuCQEE9QNHLkMoRsfDxQ",
+     "5tjChpn1rVdtXpE1vonj6npMPh1PELDfucASi1nmLKzv",
+     "AJLekDYVXfwPwPFcfYyyUrkmDGfeEdSdcm12Ue9wZkeY",
+     "BicFdNT7gfzuGKEoUDJi1hAKt9Ndtxs5yzVm5ctRfZY2",
+     "DEHuZtzW7ggqnQXvhvjNAjVmRU6H8DVdjeWNd5sd3tDv",
+     "DNH5KVzdrCthASqZFnzkzJ2eXPjUKpaWL4KMX5PehpN5"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 43200
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 4,
+    "line": "4-of-6 Squads v4 multisig: 4 forged Ed25519 signatures replace the code after a 12h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "sCanpzodQ7MEC7mpi7ehMtYEkbindzjJQE3JQMAo7fR",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "2CLTKG3RDo2vBVT8bxUxypYkvDrqcZJDqnNaZgyyC8bL",
+   "deploySlot": 476623708,
+   "txShare": 0.00010744023636852001,
+   "txs": 2,
+   "ranked": false,
+   "authority": {
+    "kind": "keypair",
+    "key": "FJ4rzLUvLjcxZDHtgAdZkFPb2dC3yuCAqvqhMgdNatCK"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 2,
+     "readsIxSysvar": 2
+    }
+   ]
+  },
+  {
+   "id": "ownitRR2j8bSNAXdgsMFSzjCe2g1V5ECDHg6ZmkYY2E",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "3WATT4h4z6fR5csTrcCJPjhtkEEdXJKWbheQ4xj8nhS3",
+   "deploySlot": 460032579,
+   "txShare": 0.00005372011818426001,
+   "txs": 1,
+   "ranked": false,
+   "authority": {
+    "kind": "keypair",
+    "key": "HA8Kj67hpUpv12YWewKfUZSEcqr1CN1TnCHMQQAzaNDe"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 1,
+     "readsIxSysvar": 1
+    }
+   ]
+  },
+  {
+   "id": "tuktukUrfhXT6ZT77QTU8RQtvgL967uRuVagWF57zVA",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "5eD2ns9eqYhRMQVaJo1cExfY1JQme6ybt2ZgjkXLA1cU",
+   "deploySlot": 476211919,
+   "txShare": 0.00010744023636852001,
+   "txs": 2,
+   "ranked": false,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "FXyzyVsmPRuZjbe97tsCpDqPAPPhBny4dr2hemo8XmL1",
+    "vault": "pULUgsYtKvT7qhsL8QJ2oJXYQUeCCdjtfawPnBqEr3U",
+    "threshold": 3,
+    "members": [
+     "mprGV3VdeBmf7o3dixtfYNgB2cHUU6cjRwTFCzWiEwd",
+     "propu8J469CCZuBxerEm3Yrzx1NDNSFkkn7SYD8MEyz",
+     "ERd6pJjzWiCsNvuJWtPYvbusUsqxhVjMEnGdqEgXbHCK",
+     "F2fn5SebfJPszEVRgZvoz9Va7pzGeZPQgdFPU6n7LFHy",
+     "GECZKJ5Nv6WFeFn7SFERnsrCA987Df5R88MryCG9VBnP",
+     "HermrxzFjZ7mthzWZCoTXWdkGEaCh8MoZPSCray3U5ym"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 0
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 3,
+    "line": "3-of-6 Squads v4 multisig: 3 forged Ed25519 signatures replace the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 2,
+     "readsIxSysvar": 2
+    }
+   ]
+  },
+  {
+   "id": "CanarFxHDSnbrPmrE79Qq6hL2p7ZMyyV4ZLTKQ6g7tpK",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "C2vT9HDjEbCt4SJhZeEHS2XmPM96kTRuhEEuBMLjemrT",
+   "deploySlot": 476964820,
+   "txShare": 0.00005372011818426001,
+   "txs": 1,
+   "ranked": false,
+   "authority": {
+    "kind": "squads",
+    "version": 4,
+    "multisig": "HCmFNRNzfW6jnRe5uMFzRSfoZfsQA8FNR3asGbpVjjDm",
+    "vault": "4aZXEa8SpUu2YpUobiCVUC2vHiKYtTojeB2RAqhX4EK8",
+    "threshold": 1,
+    "members": [
+     "5ggs2vd1csz74YMCzxesmcUEd3ycYFKAW6kfyttVYwBv",
+     "6vkzAQLAERW5RKHX68ZCDxWxW77T8dMqYUYMXCe6ooMC",
+     "7tH1k4PsMu3sNUYJxD5ezxhAmYYXyVVZz5c3dbaxcvUV",
+     "8g2PMddbKrqpPtd74pWM16xnDwtpKtkDJNDsQ9cWJZAC",
+     "BEUTwDjLNoXvT26J9CZD5A1Fsr9WF2UXdcUVZuy4zQ3d",
+     "BMGYmN1hG8evD3pvy1Rk41bFUdGGVP5fYJbh2JHMonqK",
+     "CmJywvWynJAiADsgTkVWu5BJus4ru2SP1PnfBXvThrxZ",
+     "DFheUjWj6BL9CuF8gAYfF6TgrbrruTTCc3vE6Ajn1gyK",
+     "G8fVffcHt3n6DkjSdYj47xWe55QjFsL4P5zhQ9RXFuPa",
+     "HrKa158AuSt2QtDWnvr81qdgBZjJ7MJGkaQ8D7pZeYMj"
+    ],
+    "configAuthority": null,
+    "timeLockSec": 14400
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "1-of-10 Squads v4 multisig: 1 forged Ed25519 signatures replace the code after a 4h time lock.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 1,
+     "readsIxSysvar": 1
+    }
+   ]
+  },
+  {
+   "id": "GpraCzoKRwVb3WfucGxCStTftB42qkoSJtpRLxshFoGF",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "J6B3dwEcxnVec5kVmDBQEv4eGP9jsqx7Hxykjx4GkenV",
+   "deploySlot": 481878943,
+   "txShare": 0.00016116035455278002,
+   "txs": 3,
+   "ranked": false,
+   "authority": {
+    "kind": "keypair",
+    "key": "DGp1TkiEbyuvm5ZmeAofgLbcDMj7L7YXKZxPKBmQRs1p"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 1,
+     "readsIxSysvar": 1
+    }
+   ]
+  },
+  {
+   "id": "99vQwtBwYtrqqD9YSXbdum3KBdxPAVxYTaQ3cfnJSrN2",
+   "name": null,
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "6y7C7Lfh1WRRbKohE2FQmFBD2asw3yMi17kStwEcAWWF",
+   "deploySlot": 476090101,
+   "txShare": 0.00016116035455278002,
+   "txs": 3,
+   "ranked": false,
+   "authority": {
+    "kind": "keypair",
+    "key": "6Bz8AWWipCDf7XCSqNuRXrEtKZM5M4Y56uP9ZRjSaMWD"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": [
+    {
+     "scheme": "ed25519",
+     "txs": 1,
+     "readsIxSysvar": 1
+    }
+   ]
+  },
+  {
+   "id": "winter5vMwvf51xrSVPTxbAAD6qiSTmPeRTSizMCQCa",
+   "name": "Winterwallet (Blueshift)",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "82xrjrH8h6gofMcp3Tf2rA4gBhT2PyFpwDUonjqUCY4g",
+   "deploySlot": 415945877,
+   "txShare": 0,
+   "txs": 0,
+   "ranked": false,
+   "authority": {
+    "kind": "keypair",
+    "key": "21VbD6sGvLyuvkwLZMTXnuYJmPiAWUBDkdeH68q2sPyT"
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": 1,
+    "line": "One forged Ed25519 signature replaces the code.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+   "name": "Squads v4",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "Fy3YMJCvwbAXUgUM5b91ucUVA3jYzwWLHL3MwBqKsh8n",
+   "deploySlot": 302582236,
+   "txShare": 0,
+   "txs": 0,
+   "ranked": false,
+   "authority": {
+    "kind": "immutable",
+    "why": "upgrade authority set to None"
+   },
+   "verdict": {
+    "falls": false,
+    "forgeries": null,
+    "line": "No upgrade key. The code cannot be swapped.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "SMPLecH534NA9acpos4G6x7uf3LWbCAwZQE9e8ZekMu",
+   "name": "Squads v3",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "Q1xCTDDfdfB4jk2Wicw1HdutFVdRik5LMKYMcZdT2rU",
+   "deploySlot": 178977035,
+   "txShare": 0,
+   "txs": 0,
+   "ranked": false,
+   "authority": {
+    "kind": "immutable",
+    "why": "upgrade authority set to None"
+   },
+   "verdict": {
+    "falls": false,
+    "forgeries": null,
+    "line": "No upgrade key. The code cannot be swapped.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  },
+  {
+   "id": "GovER5Lthms3bLBqWub97yVrMmEogzX7xNjdXpPPCVZw",
+   "name": "SPL Governance",
+   "project": null,
+   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+   "programData": "BZYjZ2ZbtAawP9WPt5yXszcoMWTvNFFX4AMbnDojtSGL",
+   "deploySlot": 468575556,
+   "txShare": 0,
+   "txs": 0,
+   "ranked": false,
+   "authority": {
+    "kind": "pda",
+    "key": "HF7gCq7BMB6cFfhharTGGm31sqDdpmvLTgF4WEoW8y9n",
+    "owner": "11111111111111111111111111111111",
+    "note": ""
+   },
+   "verdict": {
+    "falls": true,
+    "forgeries": null,
+    "line": "Controlled by a program-derived address we could not trace to its multisig or governance. Every signer path to it today ends in Ed25519 keys.",
+    "inherits": []
+   },
+   "hiddenCrypto": []
+  }
+ ],
+ "sweptAt": "2026-12-17T07:59:56.677Z"
+}

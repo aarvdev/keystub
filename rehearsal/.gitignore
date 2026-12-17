@@ -1,0 +1,5 @@
+node_modules/
+payload/target/
+scratch/
+data/fork-squads-v4.json
+data/fork-winterwallet-head.json

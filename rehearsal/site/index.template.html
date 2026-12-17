@@ -1,0 +1,312 @@
+<title>Q-Day Rehearsal</title>
+<meta name="claude:search" content="A report from a dress rehearsal of Q-Day on a copy of Solana mainnet: which busy programs can have their code replaced once Ed25519 signatures can be forged, a replay of a post-quantum vault being drained, and Keystub Authority, a Falcon-512 upgrade authority that survives. Styled like a theatre stage and cue sheet, with a program lookup.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf8f3,#140c0f);--panel:light-dark(#ffffff,#1f1418);--ink:light-dark(#1b1013,#f4ece6);--soft:light-dark(#5d4b50,#bfaeb2);--line:light-dark(#e6ddd6,#3a2a30);
+--red:#7d1022;--red2:#a3182f;--deep:#4a0814;--exit:light-dark(#0b8f55,#2fe08f);--exitbg:light-dark(#e3f6ec,#0f2a1e);--fall:light-dark(#b3122c,#ff5a72);--fallbg:light-dark(#fbe7ea,#3a1219);--gold:#f2d49b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:72%;font-weight:850;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5.2vw,58px)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px;font-stretch:85%}
+p{margin:.6em 0;max-width:68ch}
+a{color:inherit}
+code,.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.86em;overflow-wrap:anywhere}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:18px;color:var(--soft)}
+/* hero */
+.hero{background:var(--red);color:#fff6ef;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero .lede{color:#f3d9d3}
+.hero .copy{padding-bottom:clamp(28px,4vw,56px)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin-top:28px}
+.stat b{display:block;font-size:clamp(32px,4vw,46px);font-stretch:70%;font-weight:900;line-height:1}
+.stat span{font-size:14px;color:#f3d9d3}
+.stage{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-bottom:0}}
+/* cue sheet */
+.acts{display:grid;gap:28px;margin-top:28px}
+.act{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.acthead{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.acthead p{margin:2px 0 0;color:var(--soft);font-size:15px}
+.meter{flex:1 1 220px;max-width:340px}
+.meter .bar{height:10px;border-radius:5px;background:var(--fallbg);overflow:hidden}
+.meter .bar i{display:block;height:100%;background:var(--exit);transition:width .6s}
+.meter small{color:var(--soft);font-size:13px}
+.cue{display:grid;grid-template-columns:44px 92px minmax(0,1fr) auto;gap:4px 14px;padding:12px 20px;border-top:1px solid var(--line);align-items:start}
+.cue:first-of-type{border-top:0}
+.cue .n{font:600 13px "JetBrains Mono",monospace;color:var(--soft);padding-top:3px}
+.who{font-size:13px;font-weight:700;padding-top:2px}
+.who.attacker{color:var(--fall)}.who.owner,.who.anyone{color:var(--soft)}
+.cue .t{font-weight:600}
+.cue .tag{justify-self:end}
+.cue .d{grid-column:3/5;color:var(--soft);font-size:14px}
+.tag{font-size:12px;font-weight:800;padding:3px 9px;border-radius:99px;white-space:nowrap;font-stretch:85%}
+.tag.falls{background:var(--fall);color:#fff}.tag.blocked{background:var(--exitbg);color:var(--exit)}.tag.ok{background:var(--line);color:var(--ink)}
+.cue.on{background:light-dark(#fff4d6,#2b2414)}
+@media(max-width:600px){.cue{grid-template-columns:36px minmax(0,1fr) auto}.who{grid-column:2/4;padding:0}.cue .t{grid-column:1/3}.cue .d{grid-column:1/4}}
+.run{font:inherit;font-weight:800;font-size:16px;min-height:44px;padding:0 22px;border-radius:99px;border:0;background:var(--red);color:#fff;cursor:pointer;margin-top:18px}
+.run:focus-visible,input:focus-visible{outline:3px solid var(--exit);outline-offset:2px}
+/* census */
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,48px);margin-top:28px}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
+.stack{display:flex;height:52px;border-radius:10px;overflow:hidden;margin:14px 0 10px}
+.stack div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:14px;overflow:hidden;white-space:nowrap}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--soft)}
+.key i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.rows{display:grid;gap:10px;margin-top:16px}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr) 44px;gap:12px;align-items:center;font-size:15px}
+.row .b{height:24px;background:var(--fallbg);border-radius:6px;overflow:hidden}.row .b i{display:block;height:100%;background:var(--fall)}
+.row b{text-align:right;font-stretch:80%}
+.look{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.look label{font-weight:700;display:block;margin-bottom:8px}
+.look input{width:100%;font:16px "JetBrains Mono",monospace;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips button{font:inherit;font-size:13px;min-height:36px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.card{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.card .v{font-size:22px;font-weight:850;font-stretch:78%;line-height:1.15}
+.card .v.falls{color:var(--fall)}.card .v.safe{color:var(--exit)}
+.card dl{display:grid;grid-template-columns:9em minmax(0,1fr);gap:6px 12px;margin:12px 0 0;font-size:14px}
+.card dt{color:var(--soft)}.card dd{margin:0}
+/* fix */
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:26px}
+.flow div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;position:relative}
+.flow b{display:block;font-stretch:80%;font-size:18px}
+.flow span{font-size:14px;color:var(--soft)}
+.flow small{display:block;margin-top:8px;font:600 12px "JetBrains Mono",monospace;color:var(--exit)}
+@media(max-width:820px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.exitband{background:var(--exitbg)}
+.exitband .tag.blocked{background:var(--panel)}
+.tried{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.tried li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:10px;align-items:baseline}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:20px}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+.cols h3{margin-bottom:6px}
+footer{background:var(--deep);color:#f3d9d3;font-size:14px}
+footer a{color:#fff}
+.hid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:20px}
+.hid div{border-left:4px solid var(--fall);padding:2px 0 2px 14px}
+.hid b{display:block;font-size:34px;font-stretch:70%;font-weight:900;line-height:1}
+.hid span{font-size:14px;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="copy">
+      <h1 id="headline">On Q-Day, most of Solana's busiest code can be swapped by a forged signature.</h1>
+      <p class="lede">We copied real mainnet state into a local fork, switched Q-Day on, and tried it, program by program. Then we moved one program's upgrade key behind Keystub Authority and ran the same attack again.</p>
+      <div class="stats" id="stats"></div>
+    </div>
+    <svg class="stage" viewBox="0 0 640 470" role="img" aria-labelledby="stage-t">
+      <title id="stage-t">A stage under a spotlight. On it, a vault labelled Winterwallet hangs from a single key tag marked Ed25519 upgrade key. A green exit sign above reads Keystub Authority.</title>
+      <defs>
+        <linearGradient id="cl" x1="0" x2="1"><stop offset="0" stop-color="#4a0814"/><stop offset="1" stop-color="#8c1428"/></linearGradient>
+        <linearGradient id="cr" x1="1" x2="0"><stop offset="0" stop-color="#4a0814"/><stop offset="1" stop-color="#8c1428"/></linearGradient>
+        <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2219"/><stop offset="1" stop-color="#1c100c"/></linearGradient>
+        <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6d8" stop-opacity=".55"/><stop offset="1" stop-color="#fff6d8" stop-opacity=".08"/></linearGradient>
+        <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9d4cf"/><stop offset="1" stop-color="#8f8780"/></linearGradient>
+      </defs>
+      <rect width="640" height="470" fill="#2a070f"/>
+      <path d="M0 340 L640 340 L640 470 L0 470Z" fill="url(#floor)"/>
+      <g stroke="#5a3626" stroke-width="2" opacity=".6"><path d="M0 372H640M0 410H640M0 452H640"/><path d="M120 340L60 470M240 340L220 470M400 340L420 470M520 340L580 470"/></g>
+      <path d="M250 0 L390 0 L520 400 L120 400Z" fill="url(#beam)"/>
+      <ellipse cx="320" cy="398" rx="200" ry="26" fill="#fff6d8" opacity=".22"/>
+      <ellipse cx="322" cy="392" rx="108" ry="12" fill="#000" opacity=".45"/>
+      <g>
+        <rect x="222" y="226" width="200" height="164" rx="12" fill="url(#steel)"/>
+        <rect x="222" y="226" width="200" height="164" rx="12" fill="none" stroke="#5f5852" stroke-width="3"/>
+        <rect x="238" y="242" width="168" height="132" rx="8" fill="#b9b2ab" stroke="#6f6760" stroke-width="2"/>
+        <circle cx="322" cy="308" r="38" fill="#a49c94" stroke="#5f5852" stroke-width="4"/>
+        <circle cx="322" cy="308" r="10" fill="#5f5852"/>
+        <g stroke="#5f5852" stroke-width="6" stroke-linecap="round"><path d="M322 272v-6M322 344v6M286 308h-6M358 308h6"/></g>
+        <path d="M232 236h184" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+        <text x="322" y="414" text-anchor="middle" fill="#f3d9d3" font-family="Archivo" font-weight="800" font-size="17" font-stretch="80%">WINTERWALLET · POST-QUANTUM VAULT</text>
+      </g>
+      <path d="M322 226 C322 196 352 188 372 170" fill="none" stroke="#c9b9a0" stroke-width="3"/>
+      <g transform="rotate(-18 392 150)">
+        <rect x="362" y="128" width="96" height="46" rx="8" fill="#f2d49b" stroke="#9a7a3c" stroke-width="2"/>
+        <circle cx="376" cy="151" r="6" fill="#2a070f"/>
+        <text x="420" y="148" text-anchor="middle" font-family="Archivo" font-weight="850" font-size="14" fill="#2a070f">Ed25519</text>
+        <text x="420" y="164" text-anchor="middle" font-family="Archivo" font-size="11" fill="#2a070f">upgrade key</text>
+      </g>
+      <path d="M0 0 H150 C138 120 150 260 128 400 H0Z" fill="url(#cl)"/>
+      <path d="M640 0 H490 C502 120 490 260 512 400 H640Z" fill="url(#cr)"/>
+      <g stroke="#3a0610" stroke-width="3" opacity=".55" fill="none"><path d="M40 0C46 140 30 280 38 400M92 0C100 150 84 270 90 400M600 0C594 140 610 280 602 400M548 0C540 150 556 270 550 400"/></g>
+      <path d="M0 0H640V34C540 54 440 40 320 50 200 40 100 54 0 34Z" fill="#5a0b18"/>
+      <g transform="translate(468 70)">
+        <rect width="150" height="44" rx="6" fill="#0f2a1e" stroke="#2fe08f" stroke-width="2"/>
+        <text x="75" y="20" text-anchor="middle" font-family="Archivo" font-weight="900" font-size="15" font-stretch="75%" fill="#2fe08f">EXIT</text>
+        <text x="75" y="36" text-anchor="middle" font-family="Archivo" font-weight="700" font-size="11" fill="#2fe08f">KEYSTUB AUTHORITY</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<section class="band" id="rehearsal">
+  <div class="wrap">
+    <h2>The rehearsal: a post-quantum vault, emptied without breaking its cryptography</h2>
+    <p class="lede" id="heist-lede"></p>
+    <button class="run" id="run" type="button">Run the rehearsal</button>
+    <div class="acts" id="acts"></div>
+  </div>
+</section>
+
+<section class="band" id="census" style="background:light-dark(#f3ece5,#1a1013)">
+  <div class="wrap">
+    <h2 id="census-h"></h2>
+    <p class="lede" id="census-lede"></p>
+    <div class="split">
+      <div>
+        <h3>Who can replace the code</h3>
+        <div class="stack" id="stackbar" aria-label="Upgrade authority types"></div>
+        <div class="key" id="stackkey"></div>
+        <h3 style="margin-top:30px">Forged signatures an attacker needs</h3>
+        <div class="rows" id="forgeries"></div>
+        <p style="font-size:14px;color:var(--soft)">A quantum attacker forges every one of them the same way, so a 4-of-7 multisig is one key recovery done four times. Time locks only delay the swap.</p>
+      </div>
+      <div class="look">
+        <label for="pid">Check a program</label>
+        <input id="pid" placeholder="Paste a program address" autocomplete="off" spellcheck="false">
+        <div class="chips" id="chips"></div>
+        <div id="result"></div>
+        <p style="font-size:13px;color:var(--soft);margin-bottom:0">Covers the busiest programs in our sample. We list totals here, not a ranking of targets: paste your own program's address to see its report.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="hidden">
+  <div class="wrap">
+    <h2>Recovery keys won't reach the cryptography inside programs</h2>
+    <p class="lede">Solana's plan lets wallets pre-register post-quantum recovery keys, which protects transaction signatures. Some programs also check Ed25519 signatures themselves, through the signature precompile, for signed prices, quotes and orders. Those checks keep trusting whatever key signed, and no account recovery key changes that.</p>
+    <div class="hid" id="hidstats"></div>
+  </div>
+</section>
+
+<section class="band exitband" id="fix">
+  <div class="wrap">
+    <h2>The fix: an upgrade authority with no private key</h2>
+    <p class="lede">Keystub Authority holds a program's upgrade authority in a program-derived address, which has no private key to recover or forge. The guard signs an upgrade only for the exact bytes a Falcon-512 key approved, and only after a public delay. Falcon is lattice-based and on NIST's post-quantum list; the key comes from the owner's existing seed phrase.</p>
+    <div class="flow" id="flow"></div>
+    <h3 style="margin-top:34px">What the attacker tried in Act 3, all with forged Ed25519 signatures</h3>
+    <ul class="tried" id="blockedlist"></ul>
+  </div>
+</section>
+
+<section class="band" id="method">
+  <div class="wrap">
+    <h2>How the rehearsal works, and what it doesn't cover</h2>
+    <div class="cols">
+      <div><h3>Q-Day, modelled</h3><p>The fork runs the real loader and the real programs on accounts copied from mainnet. Q-Day means one thing: a valid Ed25519 signature for any public key on the curve. Program-derived addresses have no key, so the fork refuses to forge them. Post-quantum checks inside programs still run for real.</p></div>
+      <div><h3>Measured, then proven</h3><p id="m2"></p></div>
+      <div><h3>Limits</h3><p id="m3"></p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <p style="margin:0">Q-Day Rehearsal and Keystub Authority are part of Keystub, built for the Solana Foundation's Quantum Solana hackathon. Not audited. Open source, MIT. Background: <a href="https://solana.com/news/solana-is-going-post-quantum">Solana is going post-quantum</a>.</p>
+    <p style="margin:.4em 0 0" id="stamp"></p>
+  </div>
+</footer>
+
+<script>
+{
+const D=/*DATA*/null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const T=D.totals,H=D.heist,S=D.sample;
+const fmt=n=>Number(n).toLocaleString('en-US');
+const pct=x=>(x*100).toFixed(0)+'%';
+const solv=l=>(l/1e9).toFixed(4)+' SOL';
+const short=k=>k?k.slice(0,4)+'…'+k.slice(-4):'';
+const hours=Math.max(1,Math.round((S.lastTime-S.firstTime)/3600));
+const ranked=D.programs.filter(p=>p.ranked);
+
+$('#headline').textContent=`On Q-Day, ${T.falls} of Solana's ${T.ranked} busiest programs can have their code replaced.`;
+const stats=[
+ [`${T.forkProven} of ${T.forkTried}`,'had their code replaced on the fork, through the real loader and Squads'],
+ [pct(T.txTouchingFallingShare),`of ${fmt(S.nonVote)} sampled transactions ran at least one of them`],
+ [`${T.oneForgery}`,'fall to a single forged signature'],
+ ['0','have a post-quantum root of trust today']];
+$('#stats').innerHTML=stats.map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+
+/* heist */
+$('#heist-lede').textContent=`Winterwallet is Blueshift's quantum-safe vault: moving funds needs a hash-based Winternitz signature, and Keystub runs on it. Its upgrade authority is one Ed25519 key. We loaded its real mainnet state at slot ${fmt(H.slot)}, ${H.vaults} vaults holding ${solv(H.vaultLamports)}, and played three acts. The amount is small; the program is the point, because the same steps work on any program whose upgrade key falls.`;
+const acts={1:['Act 1 · Today','Ed25519 holds.'],2:['Act 2 · Q-Day, as deployed','Any Ed25519 signature can be forged.'],3:['Act 3 · Q-Day, guarded','Same program, upgrade authority moved behind Keystub Authority beforehand.']};
+const after={1:H.vaultLamports,2:H.vaultLamports-H.stolenUnguarded,3:H.vaultLamports-H.stolenGuarded};
+let n=0;
+$('#acts').innerHTML=Object.keys(acts).map(a=>{
+ const st=H.steps.filter(s=>s.a===a);
+ const left=after[a],w=H.vaultLamports?left/H.vaultLamports*100:0;
+ return `<article class="act" data-act="${a}"><div class="acthead"><div><h3>${esc(acts[a][0])}</h3><p>${esc(acts[a][1])}</p></div>
+ <div class="meter"><div class="bar"><i data-w="${w}" style="width:100%"></i></div><small>Vaults hold <b data-left>${esc(solv(H.vaultLamports))}</b> <span data-final="${esc(solv(left))}"></span></small></div></div>
+ ${st.map(s=>{n++;const cls=s.ok?(s.who==='attacker'?'falls':'ok'):'blocked';const word=s.ok?(s.who==='attacker'?'Falls':'OK'):'Blocked';
+ const det=[s.ok?'':s.e,s.note,s.cu>1000&&!(s.note||'').includes('CU')?`${fmt(s.cu)} compute units`:''].filter(Boolean).join(' · ');
+ return `<div class="cue" data-cue><span class="n">Q${String(n).padStart(2,'0')}</span><span class="who ${s.who}">${esc(s.who[0].toUpperCase()+s.who.slice(1))}</span><span class="t">${esc(s.t)}</span><span class="tag ${cls}">${word}</span>${det?`<span class="d">${esc(det)}</span>`:''}</div>`}).join('')}</article>`}).join('');
+const settle=()=>document.querySelectorAll('.act').forEach(el=>{const i=el.querySelector('[data-w]');i.style.width=i.dataset.w+'%';el.querySelector('[data-left]').textContent=el.querySelector('[data-final]').dataset.final});
+settle();
+let timer=null;
+$('#run').addEventListener('click',()=>{
+ clearTimeout(timer);const cues=[...document.querySelectorAll('[data-cue]')];
+ document.querySelectorAll('.act').forEach(el=>{el.querySelector('[data-w]').style.width='100%';el.querySelector('[data-left]').textContent=solv(H.vaultLamports)});
+ let i=0;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const step=()=>{cues.forEach(c=>c.classList.remove('on'));if(i>=cues.length){settle();return}
+  const c=cues[i++];c.classList.add('on');if(!reduce)c.scrollIntoView({block:'nearest'});
+  const act=c.closest('.act');if(!c.nextElementSibling||!c.nextElementSibling.matches('[data-cue]')){const m=act.querySelector('[data-w]');m.style.width=m.dataset.w+'%';act.querySelector('[data-left]').textContent=act.querySelector('[data-final]').dataset.final}
+  timer=setTimeout(step,reduce?0:900)};
+ step();
+});
+
+/* census */
+$('#census-h').textContent=`${T.falls} of ${T.ranked} busy programs answer to Ed25519 keys`;
+$('#census-lede').textContent=`We sampled ${S.blocks} mainnet blocks across about ${hours} hours, ${fmt(S.nonVote)} successful transactions, and ranked programs by how many transactions they ran in. For each one we read who can replace its code and followed multisigs down to their members.`;
+const kinds=[['keypair','One keypair','var(--fall)'],['squads','Squads multisig','#d2556a'],['pda','Other PDA, traced to Ed25519','#e797a4'],['immutable','No upgrade key','var(--exit)'],['native','Built into validators','#7a8c84']];
+const cnt=k=>ranked.filter(p=>p.k===k).length;
+$('#stackbar').innerHTML=kinds.filter(([k])=>cnt(k)).map(([k,l,c])=>`<div style="flex:${cnt(k)};background:${c}" title="${esc(l)}">${cnt(k)}</div>`).join('');
+$('#stackkey').innerHTML=kinds.filter(([k])=>cnt(k)).map(([k,l,c])=>`<span><i style="background:${c}"></i>${esc(l)} · ${cnt(k)}</span>`).join('');
+const buckets=[['1 signature',p=>p.f===1],['2',p=>p.f===2],['3',p=>p.f===3],['4',p=>p.f===4],['5 or more',p=>p.f>=5],['Not traced',p=>p.falls&&p.f==null]];
+const fall=ranked.filter(p=>p.falls),mx=Math.max(...buckets.map(([,f])=>fall.filter(f).length),1);
+$('#forgeries').innerHTML=buckets.map(([l,f])=>{const c=fall.filter(f).length;return c?`<div class="row"><span>${esc(l)}</span><div class="b"><i style="width:${c/mx*100}%"></i></div><b>${c}</b></div>`:''}).join('');
+const show=p=>{
+ if(!p){$('#result').innerHTML=`<div class="card"><div class="v">Not in this sample</div><p style="margin:6px 0 0;color:var(--soft)">Only the busiest programs are covered. Run the census yourself for any address.</p></div>`;return}
+ const proof=p.id===H.program?'Code replaced and all vaults drained in the rehearsal above':p.proof?(p.proof.ok?`Replaced on the fork with ${p.proof.how==='keypair'?'1 forged key':p.proof.forged+' forged Squads member signatures'}`:`Not replaced on the fork: ${p.proof.err}`):(p.falls?'Read from chain, not run on the fork':'Nothing to run');
+ $('#result').innerHTML=`<div class="card"><div class="v ${p.falls?'falls':'safe'}">${p.falls?'Code can be replaced on Q-Day':'Code cannot be swapped'}</div>
+ <p style="margin:6px 0 0">${esc(p.line)}</p><dl>
+ <dt>Program</dt><dd class="mono">${esc(p.n?p.n+' · ':'')}${esc(short(p.id))}</dd>
+ <dt>Root of trust</dt><dd>${esc({keypair:'Ed25519 keypair',squads:`Squads v${p.v} multisig, ${p.th}-of-${p.m}${p.cfg?', with config authority':''}`,pda:'Program-derived address',immutable:'None',native:'Validator',missing:'Unknown'}[p.k])}${p.key?` <span class="mono">${esc(short(p.key))}</span>`:''}</dd>
+ <dt>Time lock</dt><dd>${p.lock?Math.round(p.lock/3600)+' hours':'None'}</dd>
+ <dt>Fork test</dt><dd>${esc(proof)}</dd>
+ <dt>Share of txs</dt><dd>${p.share>=0.01?p.share+'%':'Under 0.01%'}</dd>
+ <dt>In-program crypto</dt><dd>${p.hid.length?'Checks '+esc(p.hid.join(', '))+' signatures through the precompile':'None seen'}</dd></dl></div>`};
+const find=q=>{q=q.trim();if(!q){$('#result').innerHTML='';return}const p=D.programs.find(x=>x.id===q)||(q.length>=6?D.programs.find(x=>x.id.startsWith(q)):null);show(p)};
+const inp=$('#pid');
+try{const s=localStorage.getItem('qday-pid');if(s)inp.value=s}catch(e){}
+inp.addEventListener('input',()=>{find(inp.value);try{localStorage.setItem('qday-pid',inp.value)}catch(e){}});
+$('#chips').innerHTML=[['Winterwallet',H.program],['Squads v4','SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf'],['Token Program','TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA']].filter(([,id])=>D.programs.some(p=>p.id===id)).map(([l,id])=>`<button type="button" data-id="${esc(id)}">${esc(l)}</button>`).join('');
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){inp.value=b.dataset.id;find(b.dataset.id)}});
+find(inp.value||H.program);if(!inp.value)inp.value=H.program;
+
+/* hidden crypto */
+const hid=D.programs.filter(p=>p.hid.length);
+const pt=D.precompileTxs,totalPre=Object.values(pt).reduce((a,b)=>a+b,0);
+$('#hidstats').innerHTML=[[hid.length,'programs read an Ed25519 precompile result inside their own code'],[fmt(totalPre),`sampled transactions carried a signature precompile (${fmt(pt.ed25519)} Ed25519, ${fmt(pt.secp256k1)} secp256k1, ${fmt(pt.secp256r1)} secp256r1)`],[hid.filter(p=>p.falls).length,'of those programs can also have their code replaced']].map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+
+/* fix */
+const cu=t=>{const s=H.steps.find(x=>x.t.startsWith(t));return s&&s.cu?fmt(s.cu)+' CU':''};
+const flow=[['Init guard','Owner creates the guard with their Falcon-512 public key. Only the current upgrade authority can.',cu('Before Q-Day')],['Arm','A Falcon proof of possession, then the loader moves the upgrade authority to the guard.',cu('Owner proves')],['Approve','Owner signs the SHA-256 of the exact new binary. The program hashes the buffer itself.',cu('Owner approves')],['Public delay',`${fmt(H.delay)} slots in which anyone can see the pending upgrade.`,''],['Execute','Anyone runs it after the delay. The guard signs the loader upgrade.','']];
+$('#flow').innerHTML=flow.map(([b,s,c],i)=>`<div><b>${i+1}. ${esc(b)}</b><span>${esc(s)}</span>${c?`<small>${esc(c)}</small>`:''}</div>`).join('');
+$('#blockedlist').innerHTML=H.steps.filter(s=>s.a==='3'&&s.who==='attacker').map(s=>`<li><span class="tag blocked">Blocked</span><span>${esc(s.t)}${s.e?` <span style="color:var(--soft)">· ${esc(s.e)}</span>`:''}</span></li>`).join('');
+
+/* method */
+$('#m2').textContent=`The census reads every ranked program's ProgramData account and, for multisig vaults, the Squads account behind them. The sweep then loads each program's real accounts into its own fork and replaces its code with a ${fmt(H.payloadBytes)}-byte payload: one forged key for keypairs; for Squads v4, a vault transaction approved by exactly the threshold of forged member signatures, with any time lock waited out. A call to the program then returns the payload's marker. ${T.forkProven} of ${T.forkTried} succeeded.`;
+$('#m3').textContent=`A sample of ${S.blocks} blocks ranks activity, not value held. Squads v3 multisigs and untraced PDAs are read, not run. A fork shows what the code allows; it does not move anything on mainnet, and quantum computers that break Ed25519 do not exist yet. The in-program crypto count only sees programs that read the instructions sysvar in a transaction with a precompile.`;
+$('#stamp').textContent=`Data from mainnet slots ${fmt(S.firstSlot)} to ${fmt(S.lastSlot)}, generated ${D.at.slice(0,16).replace('T',' ')} UTC.`;
+}
+</script>

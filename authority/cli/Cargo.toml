@@ -1,0 +1,21 @@
+[package]
+name = "keystub-authority-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "Signer for Keystub Authority: Falcon-512 key from the seed phrase, arm / upgrade / cancel approvals"
+
+[[bin]]
+name = "ksauth"
+path = "src/main.rs"
+
+[dependencies]
+keystub-authority-core = { workspace = true }
+lifeboat-sdk = { path = "../../lifeboat/lifeboat/sdk" }
+bs58 = "0.5"
+hex = "0.4"
+sha2 = "0.10"
+
+[dev-dependencies]
+solana-falcon512 = { workspace = true }

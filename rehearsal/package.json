@@ -1,0 +1,25 @@
+{
+  "name": "keystub-qday-rehearsal",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Q-Day Rehearsal: run a curve break against a copy of Solana mainnet",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.99.0",
+    "@sqds/multisig": "^2.1.4",
+    "bs58": "^6.0.0",
+    "litesvm": "^1.6.4"
+  },
+  "scripts": {
+    "census": "node src/census.ts --blocks 80 --top 150",
+    "sweep": "node src/sweep.ts",
+    "heist": "node src/heist.ts",
+    "site": "node site/build.ts",
+    "build:programs": "cd ../authority && cargo-build-sbf --manifest-path program/Cargo.toml && cargo build --release -p keystub-authority-cli && cd ../rehearsal/payload && cargo-build-sbf",
+    "all": "npm run build:programs && npm run census && npm run sweep && npm run heist && npm run site"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
